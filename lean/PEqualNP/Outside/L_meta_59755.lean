@@ -1,8 +1,9 @@
 import PEqualNP.Defs
 
+namespace PEqualNP.Outside.L_meta_59755
+
 /- Adapted from NlkIas9’s kernel-checked search in PEqualNP.Outside.L_meta_59753 (Apache-2.0). The graph, predicate, bit tables, and witness below are specialized to L_meta_59755. -/
 
-namespace PEqualNP.Outside.L_meta_59755
 variable {R : ℕ → ℕ}
 def op (d : Bool) (a b : ℕ) : ℕ := bif d then a ||| b else a &&& b
 lemma op_comm (d : Bool) (a b : ℕ) : op d a b = op d b a := by
@@ -5687,1019 +5688,1700 @@ lemma consGrade {z l} {R : List (ℕ × ℕ)} (h : HasGrade 1 (z,l)) (tail : ∀
 end PEqualNP.Outside.L_meta_59755
 
 namespace PEqualNP.Outside.L_meta_59755
-set_option maxRecDepth 100000
-set_option maxHeartbeats 0
+set_option maxRecDepth 100000 in
+set_option maxHeartbeats 0 in
 def P5 : List (ℕ × ℕ) := []
+set_option maxRecDepth 100000 in
+set_option maxHeartbeats 0 in
 def G5 : List (ℕ × ℕ) := []
+set_option maxRecDepth 100000 in
+set_option maxHeartbeats 0 in
 lemma P5ok : ∀ e ∈ P5, Imp [] e.1 e.2 := by simp [P5]
+set_option maxRecDepth 100000 in
+set_option maxHeartbeats 0 in
 lemma G5ok : ∀ e ∈ G5, HasGrade 1 e := by simp [G5]
+set_option maxRecDepth 100000 in
+set_option maxHeartbeats 0 in
 lemma p_15 : Imp [] 15 4 :=
   imp_okEG1 (e := (15,4)) (Q := pr P5 15) (Q1 := pr G5 15) (by decide +kernel)
     (fun e he => P5ok e (List.mem_of_mem_filter he)) (fun e he => G5ok e (List.mem_of_mem_filter he))
+set_option maxRecDepth 100000 in
+set_option maxHeartbeats 0 in
 lemma g_15 : HasGrade 1 (15,4) :=
   checkedGrade (before := G5) (e := (15,4)) p_15
     (fun e he => by simpa [gradedRow] using G5ok e he) (by decide +kernel)
+set_option maxRecDepth 100000 in
+set_option maxHeartbeats 0 in
 lemma p_23 : Imp [] 23 7 :=
   imp_okEG1 (e := (23,7)) (Q := pr P5 23) (Q1 := pr G5 23) (by decide +kernel)
     (fun e he => P5ok e (List.mem_of_mem_filter he)) (fun e he => G5ok e (List.mem_of_mem_filter he))
+set_option maxRecDepth 100000 in
+set_option maxHeartbeats 0 in
 lemma g_23 : HasGrade 1 (23,7) :=
   checkedGrade (before := G5) (e := (23,7)) p_23
     (fun e he => by simpa [gradedRow] using G5ok e he) (by decide +kernel)
+set_option maxRecDepth 100000 in
+set_option maxHeartbeats 0 in
 lemma p_27 : Imp [] 27 7 :=
   imp_okEG1 (e := (27,7)) (Q := pr P5 27) (Q1 := pr G5 27) (by decide +kernel)
     (fun e he => P5ok e (List.mem_of_mem_filter he)) (fun e he => G5ok e (List.mem_of_mem_filter he))
+set_option maxRecDepth 100000 in
+set_option maxHeartbeats 0 in
 lemma g_27 : HasGrade 1 (27,7) :=
   checkedGrade (before := G5) (e := (27,7)) p_27
     (fun e he => by simpa [gradedRow] using G5ok e he) (by decide +kernel)
+set_option maxRecDepth 100000 in
+set_option maxHeartbeats 0 in
 lemma p_29 : Imp [] 29 7 :=
   imp_okEG1 (e := (29,7)) (Q := pr P5 29) (Q1 := pr G5 29) (by decide +kernel)
     (fun e he => P5ok e (List.mem_of_mem_filter he)) (fun e he => G5ok e (List.mem_of_mem_filter he))
+set_option maxRecDepth 100000 in
+set_option maxHeartbeats 0 in
 lemma g_29 : HasGrade 1 (29,7) :=
   checkedGrade (before := G5) (e := (29,7)) p_29
     (fun e he => by simpa [gradedRow] using G5ok e he) (by decide +kernel)
+set_option maxRecDepth 100000 in
+set_option maxHeartbeats 0 in
 lemma p_30 : Imp [] 30 7 :=
   imp_okEG1 (e := (30,7)) (Q := pr P5 30) (Q1 := pr G5 30) (by decide +kernel)
     (fun e he => P5ok e (List.mem_of_mem_filter he)) (fun e he => G5ok e (List.mem_of_mem_filter he))
+set_option maxRecDepth 100000 in
+set_option maxHeartbeats 0 in
 lemma g_30 : HasGrade 1 (30,7) :=
   checkedGrade (before := G5) (e := (30,7)) p_30
     (fun e he => by simpa [gradedRow] using G5ok e he) (by decide +kernel)
+set_option maxRecDepth 100000 in
+set_option maxHeartbeats 0 in
 lemma p_39 : Imp [] 39 4 :=
   imp_okEG1 (e := (39,4)) (Q := pr P5 39) (Q1 := pr G5 39) (by decide +kernel)
     (fun e he => P5ok e (List.mem_of_mem_filter he)) (fun e he => G5ok e (List.mem_of_mem_filter he))
+set_option maxRecDepth 100000 in
+set_option maxHeartbeats 0 in
 lemma g_39 : HasGrade 1 (39,4) :=
   checkedGrade (before := G5) (e := (39,4)) p_39
     (fun e he => by simpa [gradedRow] using G5ok e he) (by decide +kernel)
+set_option maxRecDepth 100000 in
+set_option maxHeartbeats 0 in
 lemma p_43 : Imp [] 43 5 :=
   imp_okEG1 (e := (43,5)) (Q := pr P5 43) (Q1 := pr G5 43) (by decide +kernel)
     (fun e he => P5ok e (List.mem_of_mem_filter he)) (fun e he => G5ok e (List.mem_of_mem_filter he))
+set_option maxRecDepth 100000 in
+set_option maxHeartbeats 0 in
 lemma g_43 : HasGrade 1 (43,5) :=
   checkedGrade (before := G5) (e := (43,5)) p_43
     (fun e he => by simpa [gradedRow] using G5ok e he) (by decide +kernel)
+set_option maxRecDepth 100000 in
+set_option maxHeartbeats 0 in
 lemma p_45 : Imp [] 45 5 :=
   imp_okEG1 (e := (45,5)) (Q := pr P5 45) (Q1 := pr G5 45) (by decide +kernel)
     (fun e he => P5ok e (List.mem_of_mem_filter he)) (fun e he => G5ok e (List.mem_of_mem_filter he))
+set_option maxRecDepth 100000 in
+set_option maxHeartbeats 0 in
 lemma g_45 : HasGrade 1 (45,5) :=
   checkedGrade (before := G5) (e := (45,5)) p_45
     (fun e he => by simpa [gradedRow] using G5ok e he) (by decide +kernel)
+set_option maxRecDepth 100000 in
+set_option maxHeartbeats 0 in
 lemma p_46 : Imp [] 46 4 :=
   imp_okEG1 (e := (46,4)) (Q := pr P5 46) (Q1 := pr G5 46) (by decide +kernel)
     (fun e he => P5ok e (List.mem_of_mem_filter he)) (fun e he => G5ok e (List.mem_of_mem_filter he))
+set_option maxRecDepth 100000 in
+set_option maxHeartbeats 0 in
 lemma g_46 : HasGrade 1 (46,4) :=
   checkedGrade (before := G5) (e := (46,4)) p_46
     (fun e he => by simpa [gradedRow] using G5ok e he) (by decide +kernel)
+set_option maxRecDepth 100000 in
+set_option maxHeartbeats 0 in
 lemma p_51 : Imp [] 51 5 :=
   imp_okEG1 (e := (51,5)) (Q := pr P5 51) (Q1 := pr G5 51) (by decide +kernel)
     (fun e he => P5ok e (List.mem_of_mem_filter he)) (fun e he => G5ok e (List.mem_of_mem_filter he))
+set_option maxRecDepth 100000 in
+set_option maxHeartbeats 0 in
 lemma g_51 : HasGrade 1 (51,5) :=
   checkedGrade (before := G5) (e := (51,5)) p_51
     (fun e he => by simpa [gradedRow] using G5ok e he) (by decide +kernel)
+set_option maxRecDepth 100000 in
+set_option maxHeartbeats 0 in
 lemma p_53 : Imp [] 53 7 :=
   imp_okEG1 (e := (53,7)) (Q := pr P5 53) (Q1 := pr G5 53) (by decide +kernel)
     (fun e he => P5ok e (List.mem_of_mem_filter he)) (fun e he => G5ok e (List.mem_of_mem_filter he))
+set_option maxRecDepth 100000 in
+set_option maxHeartbeats 0 in
 lemma g_53 : HasGrade 1 (53,7) :=
   checkedGrade (before := G5) (e := (53,7)) p_53
     (fun e he => by simpa [gradedRow] using G5ok e he) (by decide +kernel)
+set_option maxRecDepth 100000 in
+set_option maxHeartbeats 0 in
 lemma p_54 : Imp [] 54 7 :=
   imp_okEG1 (e := (54,7)) (Q := pr P5 54) (Q1 := pr G5 54) (by decide +kernel)
     (fun e he => P5ok e (List.mem_of_mem_filter he)) (fun e he => G5ok e (List.mem_of_mem_filter he))
+set_option maxRecDepth 100000 in
+set_option maxHeartbeats 0 in
 lemma g_54 : HasGrade 1 (54,7) :=
   checkedGrade (before := G5) (e := (54,7)) p_54
     (fun e he => by simpa [gradedRow] using G5ok e he) (by decide +kernel)
+set_option maxRecDepth 100000 in
+set_option maxHeartbeats 0 in
 lemma p_57 : Imp [] 57 5 :=
   imp_okEG1 (e := (57,5)) (Q := pr P5 57) (Q1 := pr G5 57) (by decide +kernel)
     (fun e he => P5ok e (List.mem_of_mem_filter he)) (fun e he => G5ok e (List.mem_of_mem_filter he))
+set_option maxRecDepth 100000 in
+set_option maxHeartbeats 0 in
 lemma g_57 : HasGrade 1 (57,5) :=
   checkedGrade (before := G5) (e := (57,5)) p_57
     (fun e he => by simpa [gradedRow] using G5ok e he) (by decide +kernel)
+set_option maxRecDepth 100000 in
+set_option maxHeartbeats 0 in
 lemma p_58 : Imp [] 58 7 :=
   imp_okEG1 (e := (58,7)) (Q := pr P5 58) (Q1 := pr G5 58) (by decide +kernel)
     (fun e he => P5ok e (List.mem_of_mem_filter he)) (fun e he => G5ok e (List.mem_of_mem_filter he))
+set_option maxRecDepth 100000 in
+set_option maxHeartbeats 0 in
 lemma g_58 : HasGrade 1 (58,7) :=
   checkedGrade (before := G5) (e := (58,7)) p_58
     (fun e he => by simpa [gradedRow] using G5ok e he) (by decide +kernel)
+set_option maxRecDepth 100000 in
+set_option maxHeartbeats 0 in
 lemma p_60 : Imp [] 60 5 :=
   imp_okEG1 (e := (60,5)) (Q := pr P5 60) (Q1 := pr G5 60) (by decide +kernel)
     (fun e he => P5ok e (List.mem_of_mem_filter he)) (fun e he => G5ok e (List.mem_of_mem_filter he))
+set_option maxRecDepth 100000 in
+set_option maxHeartbeats 0 in
 lemma g_60 : HasGrade 1 (60,5) :=
   checkedGrade (before := G5) (e := (60,5)) p_60
     (fun e he => by simpa [gradedRow] using G5ok e he) (by decide +kernel)
+set_option maxRecDepth 100000 in
+set_option maxHeartbeats 0 in
 lemma p_71 : Imp [] 71 4 :=
   imp_okEG1 (e := (71,4)) (Q := pr P5 71) (Q1 := pr G5 71) (by decide +kernel)
     (fun e he => P5ok e (List.mem_of_mem_filter he)) (fun e he => G5ok e (List.mem_of_mem_filter he))
+set_option maxRecDepth 100000 in
+set_option maxHeartbeats 0 in
 lemma g_71 : HasGrade 1 (71,4) :=
   checkedGrade (before := G5) (e := (71,4)) p_71
     (fun e he => by simpa [gradedRow] using G5ok e he) (by decide +kernel)
+set_option maxRecDepth 100000 in
+set_option maxHeartbeats 0 in
 lemma p_75 : Imp [] 75 5 :=
   imp_okEG1 (e := (75,5)) (Q := pr P5 75) (Q1 := pr G5 75) (by decide +kernel)
     (fun e he => P5ok e (List.mem_of_mem_filter he)) (fun e he => G5ok e (List.mem_of_mem_filter he))
+set_option maxRecDepth 100000 in
+set_option maxHeartbeats 0 in
 lemma g_75 : HasGrade 1 (75,5) :=
   checkedGrade (before := G5) (e := (75,5)) p_75
     (fun e he => by simpa [gradedRow] using G5ok e he) (by decide +kernel)
+set_option maxRecDepth 100000 in
+set_option maxHeartbeats 0 in
 lemma p_77 : Imp [] 77 5 :=
   imp_okEG1 (e := (77,5)) (Q := pr P5 77) (Q1 := pr G5 77) (by decide +kernel)
     (fun e he => P5ok e (List.mem_of_mem_filter he)) (fun e he => G5ok e (List.mem_of_mem_filter he))
+set_option maxRecDepth 100000 in
+set_option maxHeartbeats 0 in
 lemma g_77 : HasGrade 1 (77,5) :=
   checkedGrade (before := G5) (e := (77,5)) p_77
     (fun e he => by simpa [gradedRow] using G5ok e he) (by decide +kernel)
+set_option maxRecDepth 100000 in
+set_option maxHeartbeats 0 in
 lemma p_78 : Imp [] 78 4 :=
   imp_okEG1 (e := (78,4)) (Q := pr P5 78) (Q1 := pr G5 78) (by decide +kernel)
     (fun e he => P5ok e (List.mem_of_mem_filter he)) (fun e he => G5ok e (List.mem_of_mem_filter he))
+set_option maxRecDepth 100000 in
+set_option maxHeartbeats 0 in
 lemma g_78 : HasGrade 1 (78,4) :=
   checkedGrade (before := G5) (e := (78,4)) p_78
     (fun e he => by simpa [gradedRow] using G5ok e he) (by decide +kernel)
+set_option maxRecDepth 100000 in
+set_option maxHeartbeats 0 in
 lemma p_83 : Imp [] 83 5 :=
   imp_okEG1 (e := (83,5)) (Q := pr P5 83) (Q1 := pr G5 83) (by decide +kernel)
     (fun e he => P5ok e (List.mem_of_mem_filter he)) (fun e he => G5ok e (List.mem_of_mem_filter he))
+set_option maxRecDepth 100000 in
+set_option maxHeartbeats 0 in
 lemma g_83 : HasGrade 1 (83,5) :=
   checkedGrade (before := G5) (e := (83,5)) p_83
     (fun e he => by simpa [gradedRow] using G5ok e he) (by decide +kernel)
+set_option maxRecDepth 100000 in
+set_option maxHeartbeats 0 in
 lemma p_85 : Imp [] 85 7 :=
   imp_okEG1 (e := (85,7)) (Q := pr P5 85) (Q1 := pr G5 85) (by decide +kernel)
     (fun e he => P5ok e (List.mem_of_mem_filter he)) (fun e he => G5ok e (List.mem_of_mem_filter he))
+set_option maxRecDepth 100000 in
+set_option maxHeartbeats 0 in
 lemma g_85 : HasGrade 1 (85,7) :=
   checkedGrade (before := G5) (e := (85,7)) p_85
     (fun e he => by simpa [gradedRow] using G5ok e he) (by decide +kernel)
+set_option maxRecDepth 100000 in
+set_option maxHeartbeats 0 in
 lemma p_86 : Imp [] 86 7 :=
   imp_okEG1 (e := (86,7)) (Q := pr P5 86) (Q1 := pr G5 86) (by decide +kernel)
     (fun e he => P5ok e (List.mem_of_mem_filter he)) (fun e he => G5ok e (List.mem_of_mem_filter he))
+set_option maxRecDepth 100000 in
+set_option maxHeartbeats 0 in
 lemma g_86 : HasGrade 1 (86,7) :=
   checkedGrade (before := G5) (e := (86,7)) p_86
     (fun e he => by simpa [gradedRow] using G5ok e he) (by decide +kernel)
+set_option maxRecDepth 100000 in
+set_option maxHeartbeats 0 in
 lemma p_89 : Imp [] 89 5 :=
   imp_okEG1 (e := (89,5)) (Q := pr P5 89) (Q1 := pr G5 89) (by decide +kernel)
     (fun e he => P5ok e (List.mem_of_mem_filter he)) (fun e he => G5ok e (List.mem_of_mem_filter he))
+set_option maxRecDepth 100000 in
+set_option maxHeartbeats 0 in
 lemma g_89 : HasGrade 1 (89,5) :=
   checkedGrade (before := G5) (e := (89,5)) p_89
     (fun e he => by simpa [gradedRow] using G5ok e he) (by decide +kernel)
+set_option maxRecDepth 100000 in
+set_option maxHeartbeats 0 in
 lemma p_90 : Imp [] 90 7 :=
   imp_okEG1 (e := (90,7)) (Q := pr P5 90) (Q1 := pr G5 90) (by decide +kernel)
     (fun e he => P5ok e (List.mem_of_mem_filter he)) (fun e he => G5ok e (List.mem_of_mem_filter he))
+set_option maxRecDepth 100000 in
+set_option maxHeartbeats 0 in
 lemma g_90 : HasGrade 1 (90,7) :=
   checkedGrade (before := G5) (e := (90,7)) p_90
     (fun e he => by simpa [gradedRow] using G5ok e he) (by decide +kernel)
+set_option maxRecDepth 100000 in
+set_option maxHeartbeats 0 in
 lemma p_92 : Imp [] 92 5 :=
   imp_okEG1 (e := (92,5)) (Q := pr P5 92) (Q1 := pr G5 92) (by decide +kernel)
     (fun e he => P5ok e (List.mem_of_mem_filter he)) (fun e he => G5ok e (List.mem_of_mem_filter he))
+set_option maxRecDepth 100000 in
+set_option maxHeartbeats 0 in
 lemma g_92 : HasGrade 1 (92,5) :=
   checkedGrade (before := G5) (e := (92,5)) p_92
     (fun e he => by simpa [gradedRow] using G5ok e he) (by decide +kernel)
+set_option maxRecDepth 100000 in
+set_option maxHeartbeats 0 in
 lemma p_99 : Imp [] 99 4 :=
   imp_okEG1 (e := (99,4)) (Q := pr P5 99) (Q1 := pr G5 99) (by decide +kernel)
     (fun e he => P5ok e (List.mem_of_mem_filter he)) (fun e he => G5ok e (List.mem_of_mem_filter he))
+set_option maxRecDepth 100000 in
+set_option maxHeartbeats 0 in
 lemma g_99 : HasGrade 1 (99,4) :=
   checkedGrade (before := G5) (e := (99,4)) p_99
     (fun e he => by simpa [gradedRow] using G5ok e he) (by decide +kernel)
+set_option maxRecDepth 100000 in
+set_option maxHeartbeats 0 in
 lemma p_101 : Imp [] 101 5 :=
   imp_okEG1 (e := (101,5)) (Q := pr P5 101) (Q1 := pr G5 101) (by decide +kernel)
     (fun e he => P5ok e (List.mem_of_mem_filter he)) (fun e he => G5ok e (List.mem_of_mem_filter he))
+set_option maxRecDepth 100000 in
+set_option maxHeartbeats 0 in
 lemma g_101 : HasGrade 1 (101,5) :=
   checkedGrade (before := G5) (e := (101,5)) p_101
     (fun e he => by simpa [gradedRow] using G5ok e he) (by decide +kernel)
+set_option maxRecDepth 100000 in
+set_option maxHeartbeats 0 in
 lemma p_102 : Imp [] 102 4 :=
   imp_okEG1 (e := (102,4)) (Q := pr P5 102) (Q1 := pr G5 102) (by decide +kernel)
     (fun e he => P5ok e (List.mem_of_mem_filter he)) (fun e he => G5ok e (List.mem_of_mem_filter he))
+set_option maxRecDepth 100000 in
+set_option maxHeartbeats 0 in
 lemma g_102 : HasGrade 1 (102,4) :=
   checkedGrade (before := G5) (e := (102,4)) p_102
     (fun e he => by simpa [gradedRow] using G5ok e he) (by decide +kernel)
+set_option maxRecDepth 100000 in
+set_option maxHeartbeats 0 in
 lemma p_105 : Imp [] 105 3 :=
   imp_okEG1 (e := (105,3)) (Q := pr P5 105) (Q1 := pr G5 105) (by decide +kernel)
     (fun e he => P5ok e (List.mem_of_mem_filter he)) (fun e he => G5ok e (List.mem_of_mem_filter he))
+set_option maxRecDepth 100000 in
+set_option maxHeartbeats 0 in
 lemma g_105 : HasGrade 1 (105,3) :=
   checkedGrade (before := G5) (e := (105,3)) p_105
     (fun e he => by simpa [gradedRow] using G5ok e he) (by decide +kernel)
+set_option maxRecDepth 100000 in
+set_option maxHeartbeats 0 in
 lemma p_106 : Imp [] 106 5 :=
   imp_okEG1 (e := (106,5)) (Q := pr P5 106) (Q1 := pr G5 106) (by decide +kernel)
     (fun e he => P5ok e (List.mem_of_mem_filter he)) (fun e he => G5ok e (List.mem_of_mem_filter he))
+set_option maxRecDepth 100000 in
+set_option maxHeartbeats 0 in
 lemma g_106 : HasGrade 1 (106,5) :=
   checkedGrade (before := G5) (e := (106,5)) p_106
     (fun e he => by simpa [gradedRow] using G5ok e he) (by decide +kernel)
+set_option maxRecDepth 100000 in
+set_option maxHeartbeats 0 in
 lemma p_108 : Imp [] 108 4 :=
   imp_okEG1 (e := (108,4)) (Q := pr P5 108) (Q1 := pr G5 108) (by decide +kernel)
     (fun e he => P5ok e (List.mem_of_mem_filter he)) (fun e he => G5ok e (List.mem_of_mem_filter he))
+set_option maxRecDepth 100000 in
+set_option maxHeartbeats 0 in
 lemma g_108 : HasGrade 1 (108,4) :=
   checkedGrade (before := G5) (e := (108,4)) p_108
     (fun e he => by simpa [gradedRow] using G5ok e he) (by decide +kernel)
+set_option maxRecDepth 100000 in
+set_option maxHeartbeats 0 in
 lemma p_113 : Imp [] 113 5 :=
   imp_okEG1 (e := (113,5)) (Q := pr P5 113) (Q1 := pr G5 113) (by decide +kernel)
     (fun e he => P5ok e (List.mem_of_mem_filter he)) (fun e he => G5ok e (List.mem_of_mem_filter he))
+set_option maxRecDepth 100000 in
+set_option maxHeartbeats 0 in
 lemma g_113 : HasGrade 1 (113,5) :=
   checkedGrade (before := G5) (e := (113,5)) p_113
     (fun e he => by simpa [gradedRow] using G5ok e he) (by decide +kernel)
+set_option maxRecDepth 100000 in
+set_option maxHeartbeats 0 in
 lemma p_114 : Imp [] 114 5 :=
   imp_okEG1 (e := (114,5)) (Q := pr P5 114) (Q1 := pr G5 114) (by decide +kernel)
     (fun e he => P5ok e (List.mem_of_mem_filter he)) (fun e he => G5ok e (List.mem_of_mem_filter he))
+set_option maxRecDepth 100000 in
+set_option maxHeartbeats 0 in
 lemma g_114 : HasGrade 1 (114,5) :=
   checkedGrade (before := G5) (e := (114,5)) p_114
     (fun e he => by simpa [gradedRow] using G5ok e he) (by decide +kernel)
+set_option maxRecDepth 100000 in
+set_option maxHeartbeats 0 in
 lemma p_116 : Imp [] 116 5 :=
   imp_okEG1 (e := (116,5)) (Q := pr P5 116) (Q1 := pr G5 116) (by decide +kernel)
     (fun e he => P5ok e (List.mem_of_mem_filter he)) (fun e he => G5ok e (List.mem_of_mem_filter he))
+set_option maxRecDepth 100000 in
+set_option maxHeartbeats 0 in
 lemma g_116 : HasGrade 1 (116,5) :=
   checkedGrade (before := G5) (e := (116,5)) p_116
     (fun e he => by simpa [gradedRow] using G5ok e he) (by decide +kernel)
+set_option maxRecDepth 100000 in
+set_option maxHeartbeats 0 in
 lemma p_120 : Imp [] 120 5 :=
   imp_okEG1 (e := (120,5)) (Q := pr P5 120) (Q1 := pr G5 120) (by decide +kernel)
     (fun e he => P5ok e (List.mem_of_mem_filter he)) (fun e he => G5ok e (List.mem_of_mem_filter he))
+set_option maxRecDepth 100000 in
+set_option maxHeartbeats 0 in
 lemma g_120 : HasGrade 1 (120,5) :=
   checkedGrade (before := G5) (e := (120,5)) p_120
     (fun e he => by simpa [gradedRow] using G5ok e he) (by decide +kernel)
+set_option maxRecDepth 100000 in
+set_option maxHeartbeats 0 in
 lemma p_135 : Imp [] 135 4 :=
   imp_okEG1 (e := (135,4)) (Q := pr P5 135) (Q1 := pr G5 135) (by decide +kernel)
     (fun e he => P5ok e (List.mem_of_mem_filter he)) (fun e he => G5ok e (List.mem_of_mem_filter he))
+set_option maxRecDepth 100000 in
+set_option maxHeartbeats 0 in
 lemma g_135 : HasGrade 1 (135,4) :=
   checkedGrade (before := G5) (e := (135,4)) p_135
     (fun e he => by simpa [gradedRow] using G5ok e he) (by decide +kernel)
+set_option maxRecDepth 100000 in
+set_option maxHeartbeats 0 in
 lemma p_139 : Imp [] 139 5 :=
   imp_okEG1 (e := (139,5)) (Q := pr P5 139) (Q1 := pr G5 139) (by decide +kernel)
     (fun e he => P5ok e (List.mem_of_mem_filter he)) (fun e he => G5ok e (List.mem_of_mem_filter he))
+set_option maxRecDepth 100000 in
+set_option maxHeartbeats 0 in
 lemma g_139 : HasGrade 1 (139,5) :=
   checkedGrade (before := G5) (e := (139,5)) p_139
     (fun e he => by simpa [gradedRow] using G5ok e he) (by decide +kernel)
+set_option maxRecDepth 100000 in
+set_option maxHeartbeats 0 in
 lemma p_141 : Imp [] 141 5 :=
   imp_okEG1 (e := (141,5)) (Q := pr P5 141) (Q1 := pr G5 141) (by decide +kernel)
     (fun e he => P5ok e (List.mem_of_mem_filter he)) (fun e he => G5ok e (List.mem_of_mem_filter he))
+set_option maxRecDepth 100000 in
+set_option maxHeartbeats 0 in
 lemma g_141 : HasGrade 1 (141,5) :=
   checkedGrade (before := G5) (e := (141,5)) p_141
     (fun e he => by simpa [gradedRow] using G5ok e he) (by decide +kernel)
+set_option maxRecDepth 100000 in
+set_option maxHeartbeats 0 in
 lemma p_142 : Imp [] 142 4 :=
   imp_okEG1 (e := (142,4)) (Q := pr P5 142) (Q1 := pr G5 142) (by decide +kernel)
     (fun e he => P5ok e (List.mem_of_mem_filter he)) (fun e he => G5ok e (List.mem_of_mem_filter he))
+set_option maxRecDepth 100000 in
+set_option maxHeartbeats 0 in
 lemma g_142 : HasGrade 1 (142,4) :=
   checkedGrade (before := G5) (e := (142,4)) p_142
     (fun e he => by simpa [gradedRow] using G5ok e he) (by decide +kernel)
+set_option maxRecDepth 100000 in
+set_option maxHeartbeats 0 in
 lemma p_147 : Imp [] 147 5 :=
   imp_okEG1 (e := (147,5)) (Q := pr P5 147) (Q1 := pr G5 147) (by decide +kernel)
     (fun e he => P5ok e (List.mem_of_mem_filter he)) (fun e he => G5ok e (List.mem_of_mem_filter he))
+set_option maxRecDepth 100000 in
+set_option maxHeartbeats 0 in
 lemma g_147 : HasGrade 1 (147,5) :=
   checkedGrade (before := G5) (e := (147,5)) p_147
     (fun e he => by simpa [gradedRow] using G5ok e he) (by decide +kernel)
+set_option maxRecDepth 100000 in
+set_option maxHeartbeats 0 in
 lemma p_149 : Imp [] 149 7 :=
   imp_okEG1 (e := (149,7)) (Q := pr P5 149) (Q1 := pr G5 149) (by decide +kernel)
     (fun e he => P5ok e (List.mem_of_mem_filter he)) (fun e he => G5ok e (List.mem_of_mem_filter he))
+set_option maxRecDepth 100000 in
+set_option maxHeartbeats 0 in
 lemma g_149 : HasGrade 1 (149,7) :=
   checkedGrade (before := G5) (e := (149,7)) p_149
     (fun e he => by simpa [gradedRow] using G5ok e he) (by decide +kernel)
+set_option maxRecDepth 100000 in
+set_option maxHeartbeats 0 in
 lemma p_150 : Imp [] 150 7 :=
   imp_okEG1 (e := (150,7)) (Q := pr P5 150) (Q1 := pr G5 150) (by decide +kernel)
     (fun e he => P5ok e (List.mem_of_mem_filter he)) (fun e he => G5ok e (List.mem_of_mem_filter he))
+set_option maxRecDepth 100000 in
+set_option maxHeartbeats 0 in
 lemma g_150 : HasGrade 1 (150,7) :=
   checkedGrade (before := G5) (e := (150,7)) p_150
     (fun e he => by simpa [gradedRow] using G5ok e he) (by decide +kernel)
+set_option maxRecDepth 100000 in
+set_option maxHeartbeats 0 in
 lemma p_153 : Imp [] 153 5 :=
   imp_okEG1 (e := (153,5)) (Q := pr P5 153) (Q1 := pr G5 153) (by decide +kernel)
     (fun e he => P5ok e (List.mem_of_mem_filter he)) (fun e he => G5ok e (List.mem_of_mem_filter he))
+set_option maxRecDepth 100000 in
+set_option maxHeartbeats 0 in
 lemma g_153 : HasGrade 1 (153,5) :=
   checkedGrade (before := G5) (e := (153,5)) p_153
     (fun e he => by simpa [gradedRow] using G5ok e he) (by decide +kernel)
+set_option maxRecDepth 100000 in
+set_option maxHeartbeats 0 in
 lemma p_154 : Imp [] 154 7 :=
   imp_okEG1 (e := (154,7)) (Q := pr P5 154) (Q1 := pr G5 154) (by decide +kernel)
     (fun e he => P5ok e (List.mem_of_mem_filter he)) (fun e he => G5ok e (List.mem_of_mem_filter he))
+set_option maxRecDepth 100000 in
+set_option maxHeartbeats 0 in
 lemma g_154 : HasGrade 1 (154,7) :=
   checkedGrade (before := G5) (e := (154,7)) p_154
     (fun e he => by simpa [gradedRow] using G5ok e he) (by decide +kernel)
+set_option maxRecDepth 100000 in
+set_option maxHeartbeats 0 in
 lemma p_156 : Imp [] 156 5 :=
   imp_okEG1 (e := (156,5)) (Q := pr P5 156) (Q1 := pr G5 156) (by decide +kernel)
     (fun e he => P5ok e (List.mem_of_mem_filter he)) (fun e he => G5ok e (List.mem_of_mem_filter he))
+set_option maxRecDepth 100000 in
+set_option maxHeartbeats 0 in
 lemma g_156 : HasGrade 1 (156,5) :=
   checkedGrade (before := G5) (e := (156,5)) p_156
     (fun e he => by simpa [gradedRow] using G5ok e he) (by decide +kernel)
+set_option maxRecDepth 100000 in
+set_option maxHeartbeats 0 in
 lemma p_163 : Imp [] 163 4 :=
   imp_okEG1 (e := (163,4)) (Q := pr P5 163) (Q1 := pr G5 163) (by decide +kernel)
     (fun e he => P5ok e (List.mem_of_mem_filter he)) (fun e he => G5ok e (List.mem_of_mem_filter he))
+set_option maxRecDepth 100000 in
+set_option maxHeartbeats 0 in
 lemma g_163 : HasGrade 1 (163,4) :=
   checkedGrade (before := G5) (e := (163,4)) p_163
     (fun e he => by simpa [gradedRow] using G5ok e he) (by decide +kernel)
+set_option maxRecDepth 100000 in
+set_option maxHeartbeats 0 in
 lemma p_165 : Imp [] 165 5 :=
   imp_okEG1 (e := (165,5)) (Q := pr P5 165) (Q1 := pr G5 165) (by decide +kernel)
     (fun e he => P5ok e (List.mem_of_mem_filter he)) (fun e he => G5ok e (List.mem_of_mem_filter he))
+set_option maxRecDepth 100000 in
+set_option maxHeartbeats 0 in
 lemma g_165 : HasGrade 1 (165,5) :=
   checkedGrade (before := G5) (e := (165,5)) p_165
     (fun e he => by simpa [gradedRow] using G5ok e he) (by decide +kernel)
+set_option maxRecDepth 100000 in
+set_option maxHeartbeats 0 in
 lemma p_166 : Imp [] 166 4 :=
   imp_okEG1 (e := (166,4)) (Q := pr P5 166) (Q1 := pr G5 166) (by decide +kernel)
     (fun e he => P5ok e (List.mem_of_mem_filter he)) (fun e he => G5ok e (List.mem_of_mem_filter he))
+set_option maxRecDepth 100000 in
+set_option maxHeartbeats 0 in
 lemma g_166 : HasGrade 1 (166,4) :=
   checkedGrade (before := G5) (e := (166,4)) p_166
     (fun e he => by simpa [gradedRow] using G5ok e he) (by decide +kernel)
+set_option maxRecDepth 100000 in
+set_option maxHeartbeats 0 in
 lemma p_169 : Imp [] 169 3 :=
   imp_okEG1 (e := (169,3)) (Q := pr P5 169) (Q1 := pr G5 169) (by decide +kernel)
     (fun e he => P5ok e (List.mem_of_mem_filter he)) (fun e he => G5ok e (List.mem_of_mem_filter he))
+set_option maxRecDepth 100000 in
+set_option maxHeartbeats 0 in
 lemma g_169 : HasGrade 1 (169,3) :=
   checkedGrade (before := G5) (e := (169,3)) p_169
     (fun e he => by simpa [gradedRow] using G5ok e he) (by decide +kernel)
+set_option maxRecDepth 100000 in
+set_option maxHeartbeats 0 in
 lemma p_170 : Imp [] 170 5 :=
   imp_okEG1 (e := (170,5)) (Q := pr P5 170) (Q1 := pr G5 170) (by decide +kernel)
     (fun e he => P5ok e (List.mem_of_mem_filter he)) (fun e he => G5ok e (List.mem_of_mem_filter he))
+set_option maxRecDepth 100000 in
+set_option maxHeartbeats 0 in
 lemma g_170 : HasGrade 1 (170,5) :=
   checkedGrade (before := G5) (e := (170,5)) p_170
     (fun e he => by simpa [gradedRow] using G5ok e he) (by decide +kernel)
+set_option maxRecDepth 100000 in
+set_option maxHeartbeats 0 in
 lemma p_172 : Imp [] 172 4 :=
   imp_okEG1 (e := (172,4)) (Q := pr P5 172) (Q1 := pr G5 172) (by decide +kernel)
     (fun e he => P5ok e (List.mem_of_mem_filter he)) (fun e he => G5ok e (List.mem_of_mem_filter he))
+set_option maxRecDepth 100000 in
+set_option maxHeartbeats 0 in
 lemma g_172 : HasGrade 1 (172,4) :=
   checkedGrade (before := G5) (e := (172,4)) p_172
     (fun e he => by simpa [gradedRow] using G5ok e he) (by decide +kernel)
+set_option maxRecDepth 100000 in
+set_option maxHeartbeats 0 in
 lemma p_177 : Imp [] 177 5 :=
   imp_okEG1 (e := (177,5)) (Q := pr P5 177) (Q1 := pr G5 177) (by decide +kernel)
     (fun e he => P5ok e (List.mem_of_mem_filter he)) (fun e he => G5ok e (List.mem_of_mem_filter he))
+set_option maxRecDepth 100000 in
+set_option maxHeartbeats 0 in
 lemma g_177 : HasGrade 1 (177,5) :=
   checkedGrade (before := G5) (e := (177,5)) p_177
     (fun e he => by simpa [gradedRow] using G5ok e he) (by decide +kernel)
+set_option maxRecDepth 100000 in
+set_option maxHeartbeats 0 in
 lemma p_178 : Imp [] 178 5 :=
   imp_okEG1 (e := (178,5)) (Q := pr P5 178) (Q1 := pr G5 178) (by decide +kernel)
     (fun e he => P5ok e (List.mem_of_mem_filter he)) (fun e he => G5ok e (List.mem_of_mem_filter he))
+set_option maxRecDepth 100000 in
+set_option maxHeartbeats 0 in
 lemma g_178 : HasGrade 1 (178,5) :=
   checkedGrade (before := G5) (e := (178,5)) p_178
     (fun e he => by simpa [gradedRow] using G5ok e he) (by decide +kernel)
+set_option maxRecDepth 100000 in
+set_option maxHeartbeats 0 in
 lemma p_180 : Imp [] 180 5 :=
   imp_okEG1 (e := (180,5)) (Q := pr P5 180) (Q1 := pr G5 180) (by decide +kernel)
     (fun e he => P5ok e (List.mem_of_mem_filter he)) (fun e he => G5ok e (List.mem_of_mem_filter he))
+set_option maxRecDepth 100000 in
+set_option maxHeartbeats 0 in
 lemma g_180 : HasGrade 1 (180,5) :=
   checkedGrade (before := G5) (e := (180,5)) p_180
     (fun e he => by simpa [gradedRow] using G5ok e he) (by decide +kernel)
+set_option maxRecDepth 100000 in
+set_option maxHeartbeats 0 in
 lemma p_184 : Imp [] 184 5 :=
   imp_okEG1 (e := (184,5)) (Q := pr P5 184) (Q1 := pr G5 184) (by decide +kernel)
     (fun e he => P5ok e (List.mem_of_mem_filter he)) (fun e he => G5ok e (List.mem_of_mem_filter he))
+set_option maxRecDepth 100000 in
+set_option maxHeartbeats 0 in
 lemma g_184 : HasGrade 1 (184,5) :=
   checkedGrade (before := G5) (e := (184,5)) p_184
     (fun e he => by simpa [gradedRow] using G5ok e he) (by decide +kernel)
+set_option maxRecDepth 100000 in
+set_option maxHeartbeats 0 in
 lemma p_195 : Imp [] 195 4 :=
   imp_okEG1 (e := (195,4)) (Q := pr P5 195) (Q1 := pr G5 195) (by decide +kernel)
     (fun e he => P5ok e (List.mem_of_mem_filter he)) (fun e he => G5ok e (List.mem_of_mem_filter he))
+set_option maxRecDepth 100000 in
+set_option maxHeartbeats 0 in
 lemma g_195 : HasGrade 1 (195,4) :=
   checkedGrade (before := G5) (e := (195,4)) p_195
     (fun e he => by simpa [gradedRow] using G5ok e he) (by decide +kernel)
+set_option maxRecDepth 100000 in
+set_option maxHeartbeats 0 in
 lemma p_197 : Imp [] 197 5 :=
   imp_okEG1 (e := (197,5)) (Q := pr P5 197) (Q1 := pr G5 197) (by decide +kernel)
     (fun e he => P5ok e (List.mem_of_mem_filter he)) (fun e he => G5ok e (List.mem_of_mem_filter he))
+set_option maxRecDepth 100000 in
+set_option maxHeartbeats 0 in
 lemma g_197 : HasGrade 1 (197,5) :=
   checkedGrade (before := G5) (e := (197,5)) p_197
     (fun e he => by simpa [gradedRow] using G5ok e he) (by decide +kernel)
+set_option maxRecDepth 100000 in
+set_option maxHeartbeats 0 in
 lemma p_198 : Imp [] 198 4 :=
   imp_okEG1 (e := (198,4)) (Q := pr P5 198) (Q1 := pr G5 198) (by decide +kernel)
     (fun e he => P5ok e (List.mem_of_mem_filter he)) (fun e he => G5ok e (List.mem_of_mem_filter he))
+set_option maxRecDepth 100000 in
+set_option maxHeartbeats 0 in
 lemma g_198 : HasGrade 1 (198,4) :=
   checkedGrade (before := G5) (e := (198,4)) p_198
     (fun e he => by simpa [gradedRow] using G5ok e he) (by decide +kernel)
+set_option maxRecDepth 100000 in
+set_option maxHeartbeats 0 in
 lemma p_201 : Imp [] 201 3 :=
   imp_okEG1 (e := (201,3)) (Q := pr P5 201) (Q1 := pr G5 201) (by decide +kernel)
     (fun e he => P5ok e (List.mem_of_mem_filter he)) (fun e he => G5ok e (List.mem_of_mem_filter he))
+set_option maxRecDepth 100000 in
+set_option maxHeartbeats 0 in
 lemma g_201 : HasGrade 1 (201,3) :=
   checkedGrade (before := G5) (e := (201,3)) p_201
     (fun e he => by simpa [gradedRow] using G5ok e he) (by decide +kernel)
+set_option maxRecDepth 100000 in
+set_option maxHeartbeats 0 in
 lemma p_202 : Imp [] 202 5 :=
   imp_okEG1 (e := (202,5)) (Q := pr P5 202) (Q1 := pr G5 202) (by decide +kernel)
     (fun e he => P5ok e (List.mem_of_mem_filter he)) (fun e he => G5ok e (List.mem_of_mem_filter he))
+set_option maxRecDepth 100000 in
+set_option maxHeartbeats 0 in
 lemma g_202 : HasGrade 1 (202,5) :=
   checkedGrade (before := G5) (e := (202,5)) p_202
     (fun e he => by simpa [gradedRow] using G5ok e he) (by decide +kernel)
+set_option maxRecDepth 100000 in
+set_option maxHeartbeats 0 in
 lemma p_204 : Imp [] 204 4 :=
   imp_okEG1 (e := (204,4)) (Q := pr P5 204) (Q1 := pr G5 204) (by decide +kernel)
     (fun e he => P5ok e (List.mem_of_mem_filter he)) (fun e he => G5ok e (List.mem_of_mem_filter he))
+set_option maxRecDepth 100000 in
+set_option maxHeartbeats 0 in
 lemma g_204 : HasGrade 1 (204,4) :=
   checkedGrade (before := G5) (e := (204,4)) p_204
     (fun e he => by simpa [gradedRow] using G5ok e he) (by decide +kernel)
+set_option maxRecDepth 100000 in
+set_option maxHeartbeats 0 in
 lemma p_209 : Imp [] 209 5 :=
   imp_okEG1 (e := (209,5)) (Q := pr P5 209) (Q1 := pr G5 209) (by decide +kernel)
     (fun e he => P5ok e (List.mem_of_mem_filter he)) (fun e he => G5ok e (List.mem_of_mem_filter he))
+set_option maxRecDepth 100000 in
+set_option maxHeartbeats 0 in
 lemma g_209 : HasGrade 1 (209,5) :=
   checkedGrade (before := G5) (e := (209,5)) p_209
     (fun e he => by simpa [gradedRow] using G5ok e he) (by decide +kernel)
+set_option maxRecDepth 100000 in
+set_option maxHeartbeats 0 in
 lemma p_210 : Imp [] 210 5 :=
   imp_okEG1 (e := (210,5)) (Q := pr P5 210) (Q1 := pr G5 210) (by decide +kernel)
     (fun e he => P5ok e (List.mem_of_mem_filter he)) (fun e he => G5ok e (List.mem_of_mem_filter he))
+set_option maxRecDepth 100000 in
+set_option maxHeartbeats 0 in
 lemma g_210 : HasGrade 1 (210,5) :=
   checkedGrade (before := G5) (e := (210,5)) p_210
     (fun e he => by simpa [gradedRow] using G5ok e he) (by decide +kernel)
+set_option maxRecDepth 100000 in
+set_option maxHeartbeats 0 in
 lemma p_212 : Imp [] 212 5 :=
   imp_okEG1 (e := (212,5)) (Q := pr P5 212) (Q1 := pr G5 212) (by decide +kernel)
     (fun e he => P5ok e (List.mem_of_mem_filter he)) (fun e he => G5ok e (List.mem_of_mem_filter he))
+set_option maxRecDepth 100000 in
+set_option maxHeartbeats 0 in
 lemma g_212 : HasGrade 1 (212,5) :=
   checkedGrade (before := G5) (e := (212,5)) p_212
     (fun e he => by simpa [gradedRow] using G5ok e he) (by decide +kernel)
+set_option maxRecDepth 100000 in
+set_option maxHeartbeats 0 in
 lemma p_216 : Imp [] 216 5 :=
   imp_okEG1 (e := (216,5)) (Q := pr P5 216) (Q1 := pr G5 216) (by decide +kernel)
     (fun e he => P5ok e (List.mem_of_mem_filter he)) (fun e he => G5ok e (List.mem_of_mem_filter he))
+set_option maxRecDepth 100000 in
+set_option maxHeartbeats 0 in
 lemma g_216 : HasGrade 1 (216,5) :=
   checkedGrade (before := G5) (e := (216,5)) p_216
     (fun e he => by simpa [gradedRow] using G5ok e he) (by decide +kernel)
+set_option maxRecDepth 100000 in
+set_option maxHeartbeats 0 in
 lemma p_225 : Imp [] 225 4 :=
   imp_okEG1 (e := (225,4)) (Q := pr P5 225) (Q1 := pr G5 225) (by decide +kernel)
     (fun e he => P5ok e (List.mem_of_mem_filter he)) (fun e he => G5ok e (List.mem_of_mem_filter he))
+set_option maxRecDepth 100000 in
+set_option maxHeartbeats 0 in
 lemma g_225 : HasGrade 1 (225,4) :=
   checkedGrade (before := G5) (e := (225,4)) p_225
     (fun e he => by simpa [gradedRow] using G5ok e he) (by decide +kernel)
+set_option maxRecDepth 100000 in
+set_option maxHeartbeats 0 in
 lemma p_226 : Imp [] 226 4 :=
   imp_okEG1 (e := (226,4)) (Q := pr P5 226) (Q1 := pr G5 226) (by decide +kernel)
     (fun e he => P5ok e (List.mem_of_mem_filter he)) (fun e he => G5ok e (List.mem_of_mem_filter he))
+set_option maxRecDepth 100000 in
+set_option maxHeartbeats 0 in
 lemma g_226 : HasGrade 1 (226,4) :=
   checkedGrade (before := G5) (e := (226,4)) p_226
     (fun e he => by simpa [gradedRow] using G5ok e he) (by decide +kernel)
+set_option maxRecDepth 100000 in
+set_option maxHeartbeats 0 in
 lemma p_228 : Imp [] 228 4 :=
   imp_okEG1 (e := (228,4)) (Q := pr P5 228) (Q1 := pr G5 228) (by decide +kernel)
     (fun e he => P5ok e (List.mem_of_mem_filter he)) (fun e he => G5ok e (List.mem_of_mem_filter he))
+set_option maxRecDepth 100000 in
+set_option maxHeartbeats 0 in
 lemma g_228 : HasGrade 1 (228,4) :=
   checkedGrade (before := G5) (e := (228,4)) p_228
     (fun e he => by simpa [gradedRow] using G5ok e he) (by decide +kernel)
+set_option maxRecDepth 100000 in
+set_option maxHeartbeats 0 in
 lemma p_232 : Imp [] 232 4 :=
   imp_okEG1 (e := (232,4)) (Q := pr P5 232) (Q1 := pr G5 232) (by decide +kernel)
     (fun e he => P5ok e (List.mem_of_mem_filter he)) (fun e he => G5ok e (List.mem_of_mem_filter he))
+set_option maxRecDepth 100000 in
+set_option maxHeartbeats 0 in
 lemma g_232 : HasGrade 1 (232,4) :=
   checkedGrade (before := G5) (e := (232,4)) p_232
     (fun e he => by simpa [gradedRow] using G5ok e he) (by decide +kernel)
+set_option maxRecDepth 100000 in
+set_option maxHeartbeats 0 in
 lemma p_240 : Imp [] 240 4 :=
   imp_okEG1 (e := (240,4)) (Q := pr P5 240) (Q1 := pr G5 240) (by decide +kernel)
     (fun e he => P5ok e (List.mem_of_mem_filter he)) (fun e he => G5ok e (List.mem_of_mem_filter he))
+set_option maxRecDepth 100000 in
+set_option maxHeartbeats 0 in
 lemma g_240 : HasGrade 1 (240,4) :=
   checkedGrade (before := G5) (e := (240,4)) p_240
     (fun e he => by simpa [gradedRow] using G5ok e he) (by decide +kernel)
+set_option maxRecDepth 100000 in
+set_option maxHeartbeats 0 in
 def P4 : List (ℕ × ℕ) := [(15,4), (23,7), (27,7), (29,7), (30,7), (39,4), (43,5), (45,5), (46,4), (51,5), (53,7), (54,7), (57,5), (58,7), (60,5), (71,4), (75,5), (77,5), (78,4), (83,5), (85,7), (86,7), (89,5), (90,7), (92,5), (99,4), (101,5), (102,4), (105,3), (106,5), (108,4), (113,5), (114,5), (116,5), (120,5), (135,4), (139,5), (141,5), (142,4), (147,5), (149,7), (150,7), (153,5), (154,7), (156,5), (163,4), (165,5), (166,4), (169,3), (170,5), (172,4), (177,5), (178,5), (180,5), (184,5), (195,4), (197,5), (198,4), (201,3), (202,5), (204,4), (209,5), (210,5), (212,5), (216,5), (225,4), (226,4), (228,4), (232,4), (240,4)] ++ P5
+set_option maxRecDepth 100000 in
+set_option maxHeartbeats 0 in
 lemma P4ok : ∀ e ∈ P4, Imp [] e.1 e.2 := consFloor p_15 (consFloor p_23 (consFloor p_27 (consFloor p_29 (consFloor p_30 (consFloor p_39 (consFloor p_43 (consFloor p_45 (consFloor p_46 (consFloor p_51 (consFloor p_53 (consFloor p_54 (consFloor p_57 (consFloor p_58 (consFloor p_60 (consFloor p_71 (consFloor p_75 (consFloor p_77 (consFloor p_78 (consFloor p_83 (consFloor p_85 (consFloor p_86 (consFloor p_89 (consFloor p_90 (consFloor p_92 (consFloor p_99 (consFloor p_101 (consFloor p_102 (consFloor p_105 (consFloor p_106 (consFloor p_108 (consFloor p_113 (consFloor p_114 (consFloor p_116 (consFloor p_120 (consFloor p_135 (consFloor p_139 (consFloor p_141 (consFloor p_142 (consFloor p_147 (consFloor p_149 (consFloor p_150 (consFloor p_153 (consFloor p_154 (consFloor p_156 (consFloor p_163 (consFloor p_165 (consFloor p_166 (consFloor p_169 (consFloor p_170 (consFloor p_172 (consFloor p_177 (consFloor p_178 (consFloor p_180 (consFloor p_184 (consFloor p_195 (consFloor p_197 (consFloor p_198 (consFloor p_201 (consFloor p_202 (consFloor p_204 (consFloor p_209 (consFloor p_210 (consFloor p_212 (consFloor p_216 (consFloor p_225 (consFloor p_226 (consFloor p_228 (consFloor p_232 (consFloor p_240 (P5ok))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))
+set_option maxRecDepth 100000 in
+set_option maxHeartbeats 0 in
 def G4 : List (ℕ × ℕ) := [(15,4), (23,7), (27,7), (29,7), (30,7), (39,4), (43,5), (45,5), (46,4), (51,5), (53,7), (54,7), (57,5), (58,7), (60,5), (71,4), (75,5), (77,5), (78,4), (83,5), (85,7), (86,7), (89,5), (90,7), (92,5), (99,4), (101,5), (102,4), (105,3), (106,5), (108,4), (113,5), (114,5), (116,5), (120,5), (135,4), (139,5), (141,5), (142,4), (147,5), (149,7), (150,7), (153,5), (154,7), (156,5), (163,4), (165,5), (166,4), (169,3), (170,5), (172,4), (177,5), (178,5), (180,5), (184,5), (195,4), (197,5), (198,4), (201,3), (202,5), (204,4), (209,5), (210,5), (212,5), (216,5), (225,4), (226,4), (228,4), (232,4), (240,4)] ++ G5
+set_option maxRecDepth 100000 in
+set_option maxHeartbeats 0 in
 lemma G4ok : ∀ e ∈ G4, HasGrade 1 e := consGrade g_15 (consGrade g_23 (consGrade g_27 (consGrade g_29 (consGrade g_30 (consGrade g_39 (consGrade g_43 (consGrade g_45 (consGrade g_46 (consGrade g_51 (consGrade g_53 (consGrade g_54 (consGrade g_57 (consGrade g_58 (consGrade g_60 (consGrade g_71 (consGrade g_75 (consGrade g_77 (consGrade g_78 (consGrade g_83 (consGrade g_85 (consGrade g_86 (consGrade g_89 (consGrade g_90 (consGrade g_92 (consGrade g_99 (consGrade g_101 (consGrade g_102 (consGrade g_105 (consGrade g_106 (consGrade g_108 (consGrade g_113 (consGrade g_114 (consGrade g_116 (consGrade g_120 (consGrade g_135 (consGrade g_139 (consGrade g_141 (consGrade g_142 (consGrade g_147 (consGrade g_149 (consGrade g_150 (consGrade g_153 (consGrade g_154 (consGrade g_156 (consGrade g_163 (consGrade g_165 (consGrade g_166 (consGrade g_169 (consGrade g_170 (consGrade g_172 (consGrade g_177 (consGrade g_178 (consGrade g_180 (consGrade g_184 (consGrade g_195 (consGrade g_197 (consGrade g_198 (consGrade g_201 (consGrade g_202 (consGrade g_204 (consGrade g_209 (consGrade g_210 (consGrade g_212 (consGrade g_216 (consGrade g_225 (consGrade g_226 (consGrade g_228 (consGrade g_232 (consGrade g_240 (G5ok))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))
 end PEqualNP.Outside.L_meta_59755
 
 namespace PEqualNP.Outside.L_meta_59755
-set_option maxRecDepth 100000
-set_option maxHeartbeats 0
+set_option maxRecDepth 100000 in
+set_option maxHeartbeats 0 in
 lemma p_7 : Imp [] 7 7 :=
   imp_okEG1 (e := (7,7)) (Q := pr P4 7) (Q1 := pr G4 7) (by decide +kernel)
     (fun e he => P4ok e (List.mem_of_mem_filter he)) (fun e he => G4ok e (List.mem_of_mem_filter he))
+set_option maxRecDepth 100000 in
+set_option maxHeartbeats 0 in
 lemma g_7 : HasGrade 1 (7,7) :=
   checkedGrade (before := G4) (e := (7,7)) p_7
     (fun e he => by simpa [gradedRow] using G4ok e he) (by decide +kernel)
+set_option maxRecDepth 100000 in
+set_option maxHeartbeats 0 in
 lemma p_11 : Imp [] 11 8 :=
   imp_okEG1 (e := (11,8)) (Q := pr P4 11) (Q1 := pr G4 11) (by decide +kernel)
     (fun e he => P4ok e (List.mem_of_mem_filter he)) (fun e he => G4ok e (List.mem_of_mem_filter he))
+set_option maxRecDepth 100000 in
+set_option maxHeartbeats 0 in
 lemma g_11 : HasGrade 1 (11,8) :=
   checkedGrade (before := G4) (e := (11,8)) p_11
     (fun e he => by simpa [gradedRow] using G4ok e he) (by decide +kernel)
+set_option maxRecDepth 100000 in
+set_option maxHeartbeats 0 in
 lemma p_13 : Imp [] 13 8 :=
   imp_okEG1 (e := (13,8)) (Q := pr P4 13) (Q1 := pr G4 13) (by decide +kernel)
     (fun e he => P4ok e (List.mem_of_mem_filter he)) (fun e he => G4ok e (List.mem_of_mem_filter he))
+set_option maxRecDepth 100000 in
+set_option maxHeartbeats 0 in
 lemma g_13 : HasGrade 1 (13,8) :=
   checkedGrade (before := G4) (e := (13,8)) p_13
     (fun e he => by simpa [gradedRow] using G4ok e he) (by decide +kernel)
+set_option maxRecDepth 100000 in
+set_option maxHeartbeats 0 in
 lemma p_14 : Imp [] 14 7 :=
   imp_okEG1 (e := (14,7)) (Q := pr P4 14) (Q1 := pr G4 14) (by decide +kernel)
     (fun e he => P4ok e (List.mem_of_mem_filter he)) (fun e he => G4ok e (List.mem_of_mem_filter he))
+set_option maxRecDepth 100000 in
+set_option maxHeartbeats 0 in
 lemma g_14 : HasGrade 1 (14,7) :=
   checkedGrade (before := G4) (e := (14,7)) p_14
     (fun e he => by simpa [gradedRow] using G4ok e he) (by decide +kernel)
+set_option maxRecDepth 100000 in
+set_option maxHeartbeats 0 in
 lemma p_19 : Imp [] 19 8 :=
   imp_okEG1 (e := (19,8)) (Q := pr P4 19) (Q1 := pr G4 19) (by decide +kernel)
     (fun e he => P4ok e (List.mem_of_mem_filter he)) (fun e he => G4ok e (List.mem_of_mem_filter he))
+set_option maxRecDepth 100000 in
+set_option maxHeartbeats 0 in
 lemma g_19 : HasGrade 1 (19,8) :=
   checkedGrade (before := G4) (e := (19,8)) p_19
     (fun e he => by simpa [gradedRow] using G4ok e he) (by decide +kernel)
+set_option maxRecDepth 100000 in
+set_option maxHeartbeats 0 in
 lemma p_21 : Imp [] 21 10 :=
   imp_okEG1 (e := (21,10)) (Q := pr P4 21) (Q1 := pr G4 21) (by decide +kernel)
     (fun e he => P4ok e (List.mem_of_mem_filter he)) (fun e he => G4ok e (List.mem_of_mem_filter he))
+set_option maxRecDepth 100000 in
+set_option maxHeartbeats 0 in
 lemma g_21 : HasGrade 1 (21,10) :=
   checkedGrade (before := G4) (e := (21,10)) p_21
     (fun e he => by simpa [gradedRow] using G4ok e he) (by decide +kernel)
+set_option maxRecDepth 100000 in
+set_option maxHeartbeats 0 in
 lemma p_22 : Imp [] 22 10 :=
   imp_okEG1 (e := (22,10)) (Q := pr P4 22) (Q1 := pr G4 22) (by decide +kernel)
     (fun e he => P4ok e (List.mem_of_mem_filter he)) (fun e he => G4ok e (List.mem_of_mem_filter he))
+set_option maxRecDepth 100000 in
+set_option maxHeartbeats 0 in
 lemma g_22 : HasGrade 1 (22,10) :=
   checkedGrade (before := G4) (e := (22,10)) p_22
     (fun e he => by simpa [gradedRow] using G4ok e he) (by decide +kernel)
+set_option maxRecDepth 100000 in
+set_option maxHeartbeats 0 in
 lemma p_25 : Imp [] 25 8 :=
   imp_okEG1 (e := (25,8)) (Q := pr P4 25) (Q1 := pr G4 25) (by decide +kernel)
     (fun e he => P4ok e (List.mem_of_mem_filter he)) (fun e he => G4ok e (List.mem_of_mem_filter he))
+set_option maxRecDepth 100000 in
+set_option maxHeartbeats 0 in
 lemma g_25 : HasGrade 1 (25,8) :=
   checkedGrade (before := G4) (e := (25,8)) p_25
     (fun e he => by simpa [gradedRow] using G4ok e he) (by decide +kernel)
+set_option maxRecDepth 100000 in
+set_option maxHeartbeats 0 in
 lemma p_26 : Imp [] 26 10 :=
   imp_okEG1 (e := (26,10)) (Q := pr P4 26) (Q1 := pr G4 26) (by decide +kernel)
     (fun e he => P4ok e (List.mem_of_mem_filter he)) (fun e he => G4ok e (List.mem_of_mem_filter he))
+set_option maxRecDepth 100000 in
+set_option maxHeartbeats 0 in
 lemma g_26 : HasGrade 1 (26,10) :=
   checkedGrade (before := G4) (e := (26,10)) p_26
     (fun e he => by simpa [gradedRow] using G4ok e he) (by decide +kernel)
+set_option maxRecDepth 100000 in
+set_option maxHeartbeats 0 in
 lemma p_28 : Imp [] 28 8 :=
   imp_okEG1 (e := (28,8)) (Q := pr P4 28) (Q1 := pr G4 28) (by decide +kernel)
     (fun e he => P4ok e (List.mem_of_mem_filter he)) (fun e he => G4ok e (List.mem_of_mem_filter he))
+set_option maxRecDepth 100000 in
+set_option maxHeartbeats 0 in
 lemma g_28 : HasGrade 1 (28,8) :=
   checkedGrade (before := G4) (e := (28,8)) p_28
     (fun e he => by simpa [gradedRow] using G4ok e he) (by decide +kernel)
+set_option maxRecDepth 100000 in
+set_option maxHeartbeats 0 in
 lemma p_35 : Imp [] 35 7 :=
   imp_okEG1 (e := (35,7)) (Q := pr P4 35) (Q1 := pr G4 35) (by decide +kernel)
     (fun e he => P4ok e (List.mem_of_mem_filter he)) (fun e he => G4ok e (List.mem_of_mem_filter he))
+set_option maxRecDepth 100000 in
+set_option maxHeartbeats 0 in
 lemma g_35 : HasGrade 1 (35,7) :=
   checkedGrade (before := G4) (e := (35,7)) p_35
     (fun e he => by simpa [gradedRow] using G4ok e he) (by decide +kernel)
+set_option maxRecDepth 100000 in
+set_option maxHeartbeats 0 in
 lemma p_37 : Imp [] 37 8 :=
   imp_okEG1 (e := (37,8)) (Q := pr P4 37) (Q1 := pr G4 37) (by decide +kernel)
     (fun e he => P4ok e (List.mem_of_mem_filter he)) (fun e he => G4ok e (List.mem_of_mem_filter he))
+set_option maxRecDepth 100000 in
+set_option maxHeartbeats 0 in
 lemma g_37 : HasGrade 1 (37,8) :=
   checkedGrade (before := G4) (e := (37,8)) p_37
     (fun e he => by simpa [gradedRow] using G4ok e he) (by decide +kernel)
+set_option maxRecDepth 100000 in
+set_option maxHeartbeats 0 in
 lemma p_38 : Imp [] 38 7 :=
   imp_okEG1 (e := (38,7)) (Q := pr P4 38) (Q1 := pr G4 38) (by decide +kernel)
     (fun e he => P4ok e (List.mem_of_mem_filter he)) (fun e he => G4ok e (List.mem_of_mem_filter he))
+set_option maxRecDepth 100000 in
+set_option maxHeartbeats 0 in
 lemma g_38 : HasGrade 1 (38,7) :=
   checkedGrade (before := G4) (e := (38,7)) p_38
     (fun e he => by simpa [gradedRow] using G4ok e he) (by decide +kernel)
+set_option maxRecDepth 100000 in
+set_option maxHeartbeats 0 in
 lemma p_41 : Imp [] 41 6 :=
   imp_okEG1 (e := (41,6)) (Q := pr P4 41) (Q1 := pr G4 41) (by decide +kernel)
     (fun e he => P4ok e (List.mem_of_mem_filter he)) (fun e he => G4ok e (List.mem_of_mem_filter he))
+set_option maxRecDepth 100000 in
+set_option maxHeartbeats 0 in
 lemma g_41 : HasGrade 1 (41,6) :=
   checkedGrade (before := G4) (e := (41,6)) p_41
     (fun e he => by simpa [gradedRow] using G4ok e he) (by decide +kernel)
+set_option maxRecDepth 100000 in
+set_option maxHeartbeats 0 in
 lemma p_42 : Imp [] 42 8 :=
   imp_okEG1 (e := (42,8)) (Q := pr P4 42) (Q1 := pr G4 42) (by decide +kernel)
     (fun e he => P4ok e (List.mem_of_mem_filter he)) (fun e he => G4ok e (List.mem_of_mem_filter he))
+set_option maxRecDepth 100000 in
+set_option maxHeartbeats 0 in
 lemma g_42 : HasGrade 1 (42,8) :=
   checkedGrade (before := G4) (e := (42,8)) p_42
     (fun e he => by simpa [gradedRow] using G4ok e he) (by decide +kernel)
+set_option maxRecDepth 100000 in
+set_option maxHeartbeats 0 in
 lemma p_44 : Imp [] 44 7 :=
   imp_okEG1 (e := (44,7)) (Q := pr P4 44) (Q1 := pr G4 44) (by decide +kernel)
     (fun e he => P4ok e (List.mem_of_mem_filter he)) (fun e he => G4ok e (List.mem_of_mem_filter he))
+set_option maxRecDepth 100000 in
+set_option maxHeartbeats 0 in
 lemma g_44 : HasGrade 1 (44,7) :=
   checkedGrade (before := G4) (e := (44,7)) p_44
     (fun e he => by simpa [gradedRow] using G4ok e he) (by decide +kernel)
+set_option maxRecDepth 100000 in
+set_option maxHeartbeats 0 in
 lemma p_49 : Imp [] 49 8 :=
   imp_okEG1 (e := (49,8)) (Q := pr P4 49) (Q1 := pr G4 49) (by decide +kernel)
     (fun e he => P4ok e (List.mem_of_mem_filter he)) (fun e he => G4ok e (List.mem_of_mem_filter he))
+set_option maxRecDepth 100000 in
+set_option maxHeartbeats 0 in
 lemma g_49 : HasGrade 1 (49,8) :=
   checkedGrade (before := G4) (e := (49,8)) p_49
     (fun e he => by simpa [gradedRow] using G4ok e he) (by decide +kernel)
+set_option maxRecDepth 100000 in
+set_option maxHeartbeats 0 in
 lemma p_50 : Imp [] 50 8 :=
   imp_okEG1 (e := (50,8)) (Q := pr P4 50) (Q1 := pr G4 50) (by decide +kernel)
     (fun e he => P4ok e (List.mem_of_mem_filter he)) (fun e he => G4ok e (List.mem_of_mem_filter he))
+set_option maxRecDepth 100000 in
+set_option maxHeartbeats 0 in
 lemma g_50 : HasGrade 1 (50,8) :=
   checkedGrade (before := G4) (e := (50,8)) p_50
     (fun e he => by simpa [gradedRow] using G4ok e he) (by decide +kernel)
+set_option maxRecDepth 100000 in
+set_option maxHeartbeats 0 in
 lemma p_52 : Imp [] 52 8 :=
   imp_okEG1 (e := (52,8)) (Q := pr P4 52) (Q1 := pr G4 52) (by decide +kernel)
     (fun e he => P4ok e (List.mem_of_mem_filter he)) (fun e he => G4ok e (List.mem_of_mem_filter he))
+set_option maxRecDepth 100000 in
+set_option maxHeartbeats 0 in
 lemma g_52 : HasGrade 1 (52,8) :=
   checkedGrade (before := G4) (e := (52,8)) p_52
     (fun e he => by simpa [gradedRow] using G4ok e he) (by decide +kernel)
+set_option maxRecDepth 100000 in
+set_option maxHeartbeats 0 in
 lemma p_56 : Imp [] 56 8 :=
   imp_okEG1 (e := (56,8)) (Q := pr P4 56) (Q1 := pr G4 56) (by decide +kernel)
     (fun e he => P4ok e (List.mem_of_mem_filter he)) (fun e he => G4ok e (List.mem_of_mem_filter he))
+set_option maxRecDepth 100000 in
+set_option maxHeartbeats 0 in
 lemma g_56 : HasGrade 1 (56,8) :=
   checkedGrade (before := G4) (e := (56,8)) p_56
     (fun e he => by simpa [gradedRow] using G4ok e he) (by decide +kernel)
+set_option maxRecDepth 100000 in
+set_option maxHeartbeats 0 in
 lemma p_67 : Imp [] 67 7 :=
   imp_okEG1 (e := (67,7)) (Q := pr P4 67) (Q1 := pr G4 67) (by decide +kernel)
     (fun e he => P4ok e (List.mem_of_mem_filter he)) (fun e he => G4ok e (List.mem_of_mem_filter he))
+set_option maxRecDepth 100000 in
+set_option maxHeartbeats 0 in
 lemma g_67 : HasGrade 1 (67,7) :=
   checkedGrade (before := G4) (e := (67,7)) p_67
     (fun e he => by simpa [gradedRow] using G4ok e he) (by decide +kernel)
+set_option maxRecDepth 100000 in
+set_option maxHeartbeats 0 in
 lemma p_69 : Imp [] 69 8 :=
   imp_okEG1 (e := (69,8)) (Q := pr P4 69) (Q1 := pr G4 69) (by decide +kernel)
     (fun e he => P4ok e (List.mem_of_mem_filter he)) (fun e he => G4ok e (List.mem_of_mem_filter he))
+set_option maxRecDepth 100000 in
+set_option maxHeartbeats 0 in
 lemma g_69 : HasGrade 1 (69,8) :=
   checkedGrade (before := G4) (e := (69,8)) p_69
     (fun e he => by simpa [gradedRow] using G4ok e he) (by decide +kernel)
+set_option maxRecDepth 100000 in
+set_option maxHeartbeats 0 in
 lemma p_70 : Imp [] 70 7 :=
   imp_okEG1 (e := (70,7)) (Q := pr P4 70) (Q1 := pr G4 70) (by decide +kernel)
     (fun e he => P4ok e (List.mem_of_mem_filter he)) (fun e he => G4ok e (List.mem_of_mem_filter he))
+set_option maxRecDepth 100000 in
+set_option maxHeartbeats 0 in
 lemma g_70 : HasGrade 1 (70,7) :=
   checkedGrade (before := G4) (e := (70,7)) p_70
     (fun e he => by simpa [gradedRow] using G4ok e he) (by decide +kernel)
+set_option maxRecDepth 100000 in
+set_option maxHeartbeats 0 in
 lemma p_73 : Imp [] 73 6 :=
   imp_okEG1 (e := (73,6)) (Q := pr P4 73) (Q1 := pr G4 73) (by decide +kernel)
     (fun e he => P4ok e (List.mem_of_mem_filter he)) (fun e he => G4ok e (List.mem_of_mem_filter he))
+set_option maxRecDepth 100000 in
+set_option maxHeartbeats 0 in
 lemma g_73 : HasGrade 1 (73,6) :=
   checkedGrade (before := G4) (e := (73,6)) p_73
     (fun e he => by simpa [gradedRow] using G4ok e he) (by decide +kernel)
+set_option maxRecDepth 100000 in
+set_option maxHeartbeats 0 in
 lemma p_74 : Imp [] 74 8 :=
   imp_okEG1 (e := (74,8)) (Q := pr P4 74) (Q1 := pr G4 74) (by decide +kernel)
     (fun e he => P4ok e (List.mem_of_mem_filter he)) (fun e he => G4ok e (List.mem_of_mem_filter he))
+set_option maxRecDepth 100000 in
+set_option maxHeartbeats 0 in
 lemma g_74 : HasGrade 1 (74,8) :=
   checkedGrade (before := G4) (e := (74,8)) p_74
     (fun e he => by simpa [gradedRow] using G4ok e he) (by decide +kernel)
+set_option maxRecDepth 100000 in
+set_option maxHeartbeats 0 in
 lemma p_76 : Imp [] 76 7 :=
   imp_okEG1 (e := (76,7)) (Q := pr P4 76) (Q1 := pr G4 76) (by decide +kernel)
     (fun e he => P4ok e (List.mem_of_mem_filter he)) (fun e he => G4ok e (List.mem_of_mem_filter he))
+set_option maxRecDepth 100000 in
+set_option maxHeartbeats 0 in
 lemma g_76 : HasGrade 1 (76,7) :=
   checkedGrade (before := G4) (e := (76,7)) p_76
     (fun e he => by simpa [gradedRow] using G4ok e he) (by decide +kernel)
+set_option maxRecDepth 100000 in
+set_option maxHeartbeats 0 in
 lemma p_81 : Imp [] 81 8 :=
   imp_okEG1 (e := (81,8)) (Q := pr P4 81) (Q1 := pr G4 81) (by decide +kernel)
     (fun e he => P4ok e (List.mem_of_mem_filter he)) (fun e he => G4ok e (List.mem_of_mem_filter he))
+set_option maxRecDepth 100000 in
+set_option maxHeartbeats 0 in
 lemma g_81 : HasGrade 1 (81,8) :=
   checkedGrade (before := G4) (e := (81,8)) p_81
     (fun e he => by simpa [gradedRow] using G4ok e he) (by decide +kernel)
+set_option maxRecDepth 100000 in
+set_option maxHeartbeats 0 in
 lemma p_82 : Imp [] 82 8 :=
   imp_okEG1 (e := (82,8)) (Q := pr P4 82) (Q1 := pr G4 82) (by decide +kernel)
     (fun e he => P4ok e (List.mem_of_mem_filter he)) (fun e he => G4ok e (List.mem_of_mem_filter he))
+set_option maxRecDepth 100000 in
+set_option maxHeartbeats 0 in
 lemma g_82 : HasGrade 1 (82,8) :=
   checkedGrade (before := G4) (e := (82,8)) p_82
     (fun e he => by simpa [gradedRow] using G4ok e he) (by decide +kernel)
+set_option maxRecDepth 100000 in
+set_option maxHeartbeats 0 in
 lemma p_84 : Imp [] 84 8 :=
   imp_okEG1 (e := (84,8)) (Q := pr P4 84) (Q1 := pr G4 84) (by decide +kernel)
     (fun e he => P4ok e (List.mem_of_mem_filter he)) (fun e he => G4ok e (List.mem_of_mem_filter he))
+set_option maxRecDepth 100000 in
+set_option maxHeartbeats 0 in
 lemma g_84 : HasGrade 1 (84,8) :=
   checkedGrade (before := G4) (e := (84,8)) p_84
     (fun e he => by simpa [gradedRow] using G4ok e he) (by decide +kernel)
+set_option maxRecDepth 100000 in
+set_option maxHeartbeats 0 in
 lemma p_88 : Imp [] 88 8 :=
   imp_okEG1 (e := (88,8)) (Q := pr P4 88) (Q1 := pr G4 88) (by decide +kernel)
     (fun e he => P4ok e (List.mem_of_mem_filter he)) (fun e he => G4ok e (List.mem_of_mem_filter he))
+set_option maxRecDepth 100000 in
+set_option maxHeartbeats 0 in
 lemma g_88 : HasGrade 1 (88,8) :=
   checkedGrade (before := G4) (e := (88,8)) p_88
     (fun e he => by simpa [gradedRow] using G4ok e he) (by decide +kernel)
+set_option maxRecDepth 100000 in
+set_option maxHeartbeats 0 in
 lemma p_97 : Imp [] 97 6 :=
   imp_okEG1 (e := (97,6)) (Q := pr P4 97) (Q1 := pr G4 97) (by decide +kernel)
     (fun e he => P4ok e (List.mem_of_mem_filter he)) (fun e he => G4ok e (List.mem_of_mem_filter he))
+set_option maxRecDepth 100000 in
+set_option maxHeartbeats 0 in
 lemma g_97 : HasGrade 1 (97,6) :=
   checkedGrade (before := G4) (e := (97,6)) p_97
     (fun e he => by simpa [gradedRow] using G4ok e he) (by decide +kernel)
+set_option maxRecDepth 100000 in
+set_option maxHeartbeats 0 in
 lemma p_98 : Imp [] 98 7 :=
   imp_okEG1 (e := (98,7)) (Q := pr P4 98) (Q1 := pr G4 98) (by decide +kernel)
     (fun e he => P4ok e (List.mem_of_mem_filter he)) (fun e he => G4ok e (List.mem_of_mem_filter he))
+set_option maxRecDepth 100000 in
+set_option maxHeartbeats 0 in
 lemma g_98 : HasGrade 1 (98,7) :=
   checkedGrade (before := G4) (e := (98,7)) p_98
     (fun e he => by simpa [gradedRow] using G4ok e he) (by decide +kernel)
+set_option maxRecDepth 100000 in
+set_option maxHeartbeats 0 in
 lemma p_100 : Imp [] 100 7 :=
   imp_okEG1 (e := (100,7)) (Q := pr P4 100) (Q1 := pr G4 100) (by decide +kernel)
     (fun e he => P4ok e (List.mem_of_mem_filter he)) (fun e he => G4ok e (List.mem_of_mem_filter he))
+set_option maxRecDepth 100000 in
+set_option maxHeartbeats 0 in
 lemma g_100 : HasGrade 1 (100,7) :=
   checkedGrade (before := G4) (e := (100,7)) p_100
     (fun e he => by simpa [gradedRow] using G4ok e he) (by decide +kernel)
+set_option maxRecDepth 100000 in
+set_option maxHeartbeats 0 in
 lemma p_104 : Imp [] 104 6 :=
   imp_okEG1 (e := (104,6)) (Q := pr P4 104) (Q1 := pr G4 104) (by decide +kernel)
     (fun e he => P4ok e (List.mem_of_mem_filter he)) (fun e he => G4ok e (List.mem_of_mem_filter he))
+set_option maxRecDepth 100000 in
+set_option maxHeartbeats 0 in
 lemma g_104 : HasGrade 1 (104,6) :=
   checkedGrade (before := G4) (e := (104,6)) p_104
     (fun e he => by simpa [gradedRow] using G4ok e he) (by decide +kernel)
+set_option maxRecDepth 100000 in
+set_option maxHeartbeats 0 in
 lemma p_112 : Imp [] 112 7 :=
   imp_okEG1 (e := (112,7)) (Q := pr P4 112) (Q1 := pr G4 112) (by decide +kernel)
     (fun e he => P4ok e (List.mem_of_mem_filter he)) (fun e he => G4ok e (List.mem_of_mem_filter he))
+set_option maxRecDepth 100000 in
+set_option maxHeartbeats 0 in
 lemma g_112 : HasGrade 1 (112,7) :=
   checkedGrade (before := G4) (e := (112,7)) p_112
     (fun e he => by simpa [gradedRow] using G4ok e he) (by decide +kernel)
+set_option maxRecDepth 100000 in
+set_option maxHeartbeats 0 in
 lemma p_131 : Imp [] 131 7 :=
   imp_okEG1 (e := (131,7)) (Q := pr P4 131) (Q1 := pr G4 131) (by decide +kernel)
     (fun e he => P4ok e (List.mem_of_mem_filter he)) (fun e he => G4ok e (List.mem_of_mem_filter he))
+set_option maxRecDepth 100000 in
+set_option maxHeartbeats 0 in
 lemma g_131 : HasGrade 1 (131,7) :=
   checkedGrade (before := G4) (e := (131,7)) p_131
     (fun e he => by simpa [gradedRow] using G4ok e he) (by decide +kernel)
+set_option maxRecDepth 100000 in
+set_option maxHeartbeats 0 in
 lemma p_133 : Imp [] 133 8 :=
   imp_okEG1 (e := (133,8)) (Q := pr P4 133) (Q1 := pr G4 133) (by decide +kernel)
     (fun e he => P4ok e (List.mem_of_mem_filter he)) (fun e he => G4ok e (List.mem_of_mem_filter he))
+set_option maxRecDepth 100000 in
+set_option maxHeartbeats 0 in
 lemma g_133 : HasGrade 1 (133,8) :=
   checkedGrade (before := G4) (e := (133,8)) p_133
     (fun e he => by simpa [gradedRow] using G4ok e he) (by decide +kernel)
+set_option maxRecDepth 100000 in
+set_option maxHeartbeats 0 in
 lemma p_134 : Imp [] 134 7 :=
   imp_okEG1 (e := (134,7)) (Q := pr P4 134) (Q1 := pr G4 134) (by decide +kernel)
     (fun e he => P4ok e (List.mem_of_mem_filter he)) (fun e he => G4ok e (List.mem_of_mem_filter he))
+set_option maxRecDepth 100000 in
+set_option maxHeartbeats 0 in
 lemma g_134 : HasGrade 1 (134,7) :=
   checkedGrade (before := G4) (e := (134,7)) p_134
     (fun e he => by simpa [gradedRow] using G4ok e he) (by decide +kernel)
+set_option maxRecDepth 100000 in
+set_option maxHeartbeats 0 in
 lemma p_137 : Imp [] 137 6 :=
   imp_okEG1 (e := (137,6)) (Q := pr P4 137) (Q1 := pr G4 137) (by decide +kernel)
     (fun e he => P4ok e (List.mem_of_mem_filter he)) (fun e he => G4ok e (List.mem_of_mem_filter he))
+set_option maxRecDepth 100000 in
+set_option maxHeartbeats 0 in
 lemma g_137 : HasGrade 1 (137,6) :=
   checkedGrade (before := G4) (e := (137,6)) p_137
     (fun e he => by simpa [gradedRow] using G4ok e he) (by decide +kernel)
+set_option maxRecDepth 100000 in
+set_option maxHeartbeats 0 in
 lemma p_138 : Imp [] 138 8 :=
   imp_okEG1 (e := (138,8)) (Q := pr P4 138) (Q1 := pr G4 138) (by decide +kernel)
     (fun e he => P4ok e (List.mem_of_mem_filter he)) (fun e he => G4ok e (List.mem_of_mem_filter he))
+set_option maxRecDepth 100000 in
+set_option maxHeartbeats 0 in
 lemma g_138 : HasGrade 1 (138,8) :=
   checkedGrade (before := G4) (e := (138,8)) p_138
     (fun e he => by simpa [gradedRow] using G4ok e he) (by decide +kernel)
+set_option maxRecDepth 100000 in
+set_option maxHeartbeats 0 in
 lemma p_140 : Imp [] 140 7 :=
   imp_okEG1 (e := (140,7)) (Q := pr P4 140) (Q1 := pr G4 140) (by decide +kernel)
     (fun e he => P4ok e (List.mem_of_mem_filter he)) (fun e he => G4ok e (List.mem_of_mem_filter he))
+set_option maxRecDepth 100000 in
+set_option maxHeartbeats 0 in
 lemma g_140 : HasGrade 1 (140,7) :=
   checkedGrade (before := G4) (e := (140,7)) p_140
     (fun e he => by simpa [gradedRow] using G4ok e he) (by decide +kernel)
+set_option maxRecDepth 100000 in
+set_option maxHeartbeats 0 in
 lemma p_145 : Imp [] 145 8 :=
   imp_okEG1 (e := (145,8)) (Q := pr P4 145) (Q1 := pr G4 145) (by decide +kernel)
     (fun e he => P4ok e (List.mem_of_mem_filter he)) (fun e he => G4ok e (List.mem_of_mem_filter he))
+set_option maxRecDepth 100000 in
+set_option maxHeartbeats 0 in
 lemma g_145 : HasGrade 1 (145,8) :=
   checkedGrade (before := G4) (e := (145,8)) p_145
     (fun e he => by simpa [gradedRow] using G4ok e he) (by decide +kernel)
+set_option maxRecDepth 100000 in
+set_option maxHeartbeats 0 in
 lemma p_146 : Imp [] 146 8 :=
   imp_okEG1 (e := (146,8)) (Q := pr P4 146) (Q1 := pr G4 146) (by decide +kernel)
     (fun e he => P4ok e (List.mem_of_mem_filter he)) (fun e he => G4ok e (List.mem_of_mem_filter he))
+set_option maxRecDepth 100000 in
+set_option maxHeartbeats 0 in
 lemma g_146 : HasGrade 1 (146,8) :=
   checkedGrade (before := G4) (e := (146,8)) p_146
     (fun e he => by simpa [gradedRow] using G4ok e he) (by decide +kernel)
+set_option maxRecDepth 100000 in
+set_option maxHeartbeats 0 in
 lemma p_148 : Imp [] 148 8 :=
   imp_okEG1 (e := (148,8)) (Q := pr P4 148) (Q1 := pr G4 148) (by decide +kernel)
     (fun e he => P4ok e (List.mem_of_mem_filter he)) (fun e he => G4ok e (List.mem_of_mem_filter he))
+set_option maxRecDepth 100000 in
+set_option maxHeartbeats 0 in
 lemma g_148 : HasGrade 1 (148,8) :=
   checkedGrade (before := G4) (e := (148,8)) p_148
     (fun e he => by simpa [gradedRow] using G4ok e he) (by decide +kernel)
+set_option maxRecDepth 100000 in
+set_option maxHeartbeats 0 in
 lemma p_152 : Imp [] 152 8 :=
   imp_okEG1 (e := (152,8)) (Q := pr P4 152) (Q1 := pr G4 152) (by decide +kernel)
     (fun e he => P4ok e (List.mem_of_mem_filter he)) (fun e he => G4ok e (List.mem_of_mem_filter he))
+set_option maxRecDepth 100000 in
+set_option maxHeartbeats 0 in
 lemma g_152 : HasGrade 1 (152,8) :=
   checkedGrade (before := G4) (e := (152,8)) p_152
     (fun e he => by simpa [gradedRow] using G4ok e he) (by decide +kernel)
+set_option maxRecDepth 100000 in
+set_option maxHeartbeats 0 in
 lemma p_161 : Imp [] 161 6 :=
   imp_okEG1 (e := (161,6)) (Q := pr P4 161) (Q1 := pr G4 161) (by decide +kernel)
     (fun e he => P4ok e (List.mem_of_mem_filter he)) (fun e he => G4ok e (List.mem_of_mem_filter he))
+set_option maxRecDepth 100000 in
+set_option maxHeartbeats 0 in
 lemma g_161 : HasGrade 1 (161,6) :=
   checkedGrade (before := G4) (e := (161,6)) p_161
     (fun e he => by simpa [gradedRow] using G4ok e he) (by decide +kernel)
+set_option maxRecDepth 100000 in
+set_option maxHeartbeats 0 in
 lemma p_162 : Imp [] 162 7 :=
   imp_okEG1 (e := (162,7)) (Q := pr P4 162) (Q1 := pr G4 162) (by decide +kernel)
     (fun e he => P4ok e (List.mem_of_mem_filter he)) (fun e he => G4ok e (List.mem_of_mem_filter he))
+set_option maxRecDepth 100000 in
+set_option maxHeartbeats 0 in
 lemma g_162 : HasGrade 1 (162,7) :=
   checkedGrade (before := G4) (e := (162,7)) p_162
     (fun e he => by simpa [gradedRow] using G4ok e he) (by decide +kernel)
+set_option maxRecDepth 100000 in
+set_option maxHeartbeats 0 in
 lemma p_164 : Imp [] 164 7 :=
   imp_okEG1 (e := (164,7)) (Q := pr P4 164) (Q1 := pr G4 164) (by decide +kernel)
     (fun e he => P4ok e (List.mem_of_mem_filter he)) (fun e he => G4ok e (List.mem_of_mem_filter he))
+set_option maxRecDepth 100000 in
+set_option maxHeartbeats 0 in
 lemma g_164 : HasGrade 1 (164,7) :=
   checkedGrade (before := G4) (e := (164,7)) p_164
     (fun e he => by simpa [gradedRow] using G4ok e he) (by decide +kernel)
+set_option maxRecDepth 100000 in
+set_option maxHeartbeats 0 in
 lemma p_168 : Imp [] 168 6 :=
   imp_okEG1 (e := (168,6)) (Q := pr P4 168) (Q1 := pr G4 168) (by decide +kernel)
     (fun e he => P4ok e (List.mem_of_mem_filter he)) (fun e he => G4ok e (List.mem_of_mem_filter he))
+set_option maxRecDepth 100000 in
+set_option maxHeartbeats 0 in
 lemma g_168 : HasGrade 1 (168,6) :=
   checkedGrade (before := G4) (e := (168,6)) p_168
     (fun e he => by simpa [gradedRow] using G4ok e he) (by decide +kernel)
+set_option maxRecDepth 100000 in
+set_option maxHeartbeats 0 in
 lemma p_176 : Imp [] 176 7 :=
   imp_okEG1 (e := (176,7)) (Q := pr P4 176) (Q1 := pr G4 176) (by decide +kernel)
     (fun e he => P4ok e (List.mem_of_mem_filter he)) (fun e he => G4ok e (List.mem_of_mem_filter he))
+set_option maxRecDepth 100000 in
+set_option maxHeartbeats 0 in
 lemma g_176 : HasGrade 1 (176,7) :=
   checkedGrade (before := G4) (e := (176,7)) p_176
     (fun e he => by simpa [gradedRow] using G4ok e he) (by decide +kernel)
+set_option maxRecDepth 100000 in
+set_option maxHeartbeats 0 in
 lemma p_193 : Imp [] 193 6 :=
   imp_okEG1 (e := (193,6)) (Q := pr P4 193) (Q1 := pr G4 193) (by decide +kernel)
     (fun e he => P4ok e (List.mem_of_mem_filter he)) (fun e he => G4ok e (List.mem_of_mem_filter he))
+set_option maxRecDepth 100000 in
+set_option maxHeartbeats 0 in
 lemma g_193 : HasGrade 1 (193,6) :=
   checkedGrade (before := G4) (e := (193,6)) p_193
     (fun e he => by simpa [gradedRow] using G4ok e he) (by decide +kernel)
+set_option maxRecDepth 100000 in
+set_option maxHeartbeats 0 in
 lemma p_194 : Imp [] 194 7 :=
   imp_okEG1 (e := (194,7)) (Q := pr P4 194) (Q1 := pr G4 194) (by decide +kernel)
     (fun e he => P4ok e (List.mem_of_mem_filter he)) (fun e he => G4ok e (List.mem_of_mem_filter he))
+set_option maxRecDepth 100000 in
+set_option maxHeartbeats 0 in
 lemma g_194 : HasGrade 1 (194,7) :=
   checkedGrade (before := G4) (e := (194,7)) p_194
     (fun e he => by simpa [gradedRow] using G4ok e he) (by decide +kernel)
+set_option maxRecDepth 100000 in
+set_option maxHeartbeats 0 in
 lemma p_196 : Imp [] 196 7 :=
   imp_okEG1 (e := (196,7)) (Q := pr P4 196) (Q1 := pr G4 196) (by decide +kernel)
     (fun e he => P4ok e (List.mem_of_mem_filter he)) (fun e he => G4ok e (List.mem_of_mem_filter he))
+set_option maxRecDepth 100000 in
+set_option maxHeartbeats 0 in
 lemma g_196 : HasGrade 1 (196,7) :=
   checkedGrade (before := G4) (e := (196,7)) p_196
     (fun e he => by simpa [gradedRow] using G4ok e he) (by decide +kernel)
+set_option maxRecDepth 100000 in
+set_option maxHeartbeats 0 in
 lemma p_200 : Imp [] 200 6 :=
   imp_okEG1 (e := (200,6)) (Q := pr P4 200) (Q1 := pr G4 200) (by decide +kernel)
     (fun e he => P4ok e (List.mem_of_mem_filter he)) (fun e he => G4ok e (List.mem_of_mem_filter he))
+set_option maxRecDepth 100000 in
+set_option maxHeartbeats 0 in
 lemma g_200 : HasGrade 1 (200,6) :=
   checkedGrade (before := G4) (e := (200,6)) p_200
     (fun e he => by simpa [gradedRow] using G4ok e he) (by decide +kernel)
+set_option maxRecDepth 100000 in
+set_option maxHeartbeats 0 in
 lemma p_208 : Imp [] 208 7 :=
   imp_okEG1 (e := (208,7)) (Q := pr P4 208) (Q1 := pr G4 208) (by decide +kernel)
     (fun e he => P4ok e (List.mem_of_mem_filter he)) (fun e he => G4ok e (List.mem_of_mem_filter he))
+set_option maxRecDepth 100000 in
+set_option maxHeartbeats 0 in
 lemma g_208 : HasGrade 1 (208,7) :=
   checkedGrade (before := G4) (e := (208,7)) p_208
     (fun e he => by simpa [gradedRow] using G4ok e he) (by decide +kernel)
+set_option maxRecDepth 100000 in
+set_option maxHeartbeats 0 in
 lemma p_224 : Imp [] 224 7 :=
   imp_okEG1 (e := (224,7)) (Q := pr P4 224) (Q1 := pr G4 224) (by decide +kernel)
     (fun e he => P4ok e (List.mem_of_mem_filter he)) (fun e he => G4ok e (List.mem_of_mem_filter he))
+set_option maxRecDepth 100000 in
+set_option maxHeartbeats 0 in
 lemma g_224 : HasGrade 1 (224,7) :=
   checkedGrade (before := G4) (e := (224,7)) p_224
     (fun e he => by simpa [gradedRow] using G4ok e he) (by decide +kernel)
+set_option maxRecDepth 100000 in
+set_option maxHeartbeats 0 in
 def P3 : List (ℕ × ℕ) := [(7,7), (11,8), (13,8), (14,7), (19,8), (21,10), (22,10), (25,8), (26,10), (28,8), (35,7), (37,8), (38,7), (41,6), (42,8), (44,7), (49,8), (50,8), (52,8), (56,8), (67,7), (69,8), (70,7), (73,6), (74,8), (76,7), (81,8), (82,8), (84,8), (88,8), (97,6), (98,7), (100,7), (104,6), (112,7), (131,7), (133,8), (134,7), (137,6), (138,8), (140,7), (145,8), (146,8), (148,8), (152,8), (161,6), (162,7), (164,7), (168,6), (176,7), (193,6), (194,7), (196,7), (200,6), (208,7), (224,7)] ++ P4
+set_option maxRecDepth 100000 in
+set_option maxHeartbeats 0 in
 lemma P3ok : ∀ e ∈ P3, Imp [] e.1 e.2 := consFloor p_7 (consFloor p_11 (consFloor p_13 (consFloor p_14 (consFloor p_19 (consFloor p_21 (consFloor p_22 (consFloor p_25 (consFloor p_26 (consFloor p_28 (consFloor p_35 (consFloor p_37 (consFloor p_38 (consFloor p_41 (consFloor p_42 (consFloor p_44 (consFloor p_49 (consFloor p_50 (consFloor p_52 (consFloor p_56 (consFloor p_67 (consFloor p_69 (consFloor p_70 (consFloor p_73 (consFloor p_74 (consFloor p_76 (consFloor p_81 (consFloor p_82 (consFloor p_84 (consFloor p_88 (consFloor p_97 (consFloor p_98 (consFloor p_100 (consFloor p_104 (consFloor p_112 (consFloor p_131 (consFloor p_133 (consFloor p_134 (consFloor p_137 (consFloor p_138 (consFloor p_140 (consFloor p_145 (consFloor p_146 (consFloor p_148 (consFloor p_152 (consFloor p_161 (consFloor p_162 (consFloor p_164 (consFloor p_168 (consFloor p_176 (consFloor p_193 (consFloor p_194 (consFloor p_196 (consFloor p_200 (consFloor p_208 (consFloor p_224 (P4ok))))))))))))))))))))))))))))))))))))))))))))))))))))))))
+set_option maxRecDepth 100000 in
+set_option maxHeartbeats 0 in
 def G3 : List (ℕ × ℕ) := [(7,7), (11,8), (13,8), (14,7), (19,8), (21,10), (22,10), (25,8), (26,10), (28,8), (35,7), (37,8), (38,7), (41,6), (42,8), (44,7), (49,8), (50,8), (52,8), (56,8), (67,7), (69,8), (70,7), (73,6), (74,8), (76,7), (81,8), (82,8), (84,8), (88,8), (97,6), (98,7), (100,7), (104,6), (112,7), (131,7), (133,8), (134,7), (137,6), (138,8), (140,7), (145,8), (146,8), (148,8), (152,8), (161,6), (162,7), (164,7), (168,6), (176,7), (193,6), (194,7), (196,7), (200,6), (208,7), (224,7)] ++ G4
+set_option maxRecDepth 100000 in
+set_option maxHeartbeats 0 in
 lemma G3ok : ∀ e ∈ G3, HasGrade 1 e := consGrade g_7 (consGrade g_11 (consGrade g_13 (consGrade g_14 (consGrade g_19 (consGrade g_21 (consGrade g_22 (consGrade g_25 (consGrade g_26 (consGrade g_28 (consGrade g_35 (consGrade g_37 (consGrade g_38 (consGrade g_41 (consGrade g_42 (consGrade g_44 (consGrade g_49 (consGrade g_50 (consGrade g_52 (consGrade g_56 (consGrade g_67 (consGrade g_69 (consGrade g_70 (consGrade g_73 (consGrade g_74 (consGrade g_76 (consGrade g_81 (consGrade g_82 (consGrade g_84 (consGrade g_88 (consGrade g_97 (consGrade g_98 (consGrade g_100 (consGrade g_104 (consGrade g_112 (consGrade g_131 (consGrade g_133 (consGrade g_134 (consGrade g_137 (consGrade g_138 (consGrade g_140 (consGrade g_145 (consGrade g_146 (consGrade g_148 (consGrade g_152 (consGrade g_161 (consGrade g_162 (consGrade g_164 (consGrade g_168 (consGrade g_176 (consGrade g_193 (consGrade g_194 (consGrade g_196 (consGrade g_200 (consGrade g_208 (consGrade g_224 (G4ok))))))))))))))))))))))))))))))))))))))))))))))))))))))))
 end PEqualNP.Outside.L_meta_59755
 
 namespace PEqualNP.Outside.L_meta_59755
-set_option maxRecDepth 100000
-set_option maxHeartbeats 0
+set_option maxRecDepth 100000 in
+set_option maxHeartbeats 0 in
 lemma p_3 : Imp [] 3 10 :=
   imp_okEG1 (e := (3,10)) (Q := pr P3 3) (Q1 := pr G3 3) (by decide +kernel)
     (fun e he => P3ok e (List.mem_of_mem_filter he)) (fun e he => G3ok e (List.mem_of_mem_filter he))
+set_option maxRecDepth 100000 in
+set_option maxHeartbeats 0 in
 lemma g_3 : HasGrade 1 (3,10) :=
   checkedGrade (before := G3) (e := (3,10)) p_3
     (fun e he => by simpa [gradedRow] using G3ok e he) (by decide +kernel)
+set_option maxRecDepth 100000 in
+set_option maxHeartbeats 0 in
 lemma p_5 : Imp [] 5 11 :=
   imp_okEG1 (e := (5,11)) (Q := pr P3 5) (Q1 := pr G3 5) (by decide +kernel)
     (fun e he => P3ok e (List.mem_of_mem_filter he)) (fun e he => G3ok e (List.mem_of_mem_filter he))
+set_option maxRecDepth 100000 in
+set_option maxHeartbeats 0 in
 lemma g_5 : HasGrade 1 (5,11) :=
   checkedGrade (before := G3) (e := (5,11)) p_5
     (fun e he => by simpa [gradedRow] using G3ok e he) (by decide +kernel)
+set_option maxRecDepth 100000 in
+set_option maxHeartbeats 0 in
 lemma p_6 : Imp [] 6 10 :=
   imp_okEG1 (e := (6,10)) (Q := pr P3 6) (Q1 := pr G3 6) (by decide +kernel)
     (fun e he => P3ok e (List.mem_of_mem_filter he)) (fun e he => G3ok e (List.mem_of_mem_filter he))
+set_option maxRecDepth 100000 in
+set_option maxHeartbeats 0 in
 lemma g_6 : HasGrade 1 (6,10) :=
   checkedGrade (before := G3) (e := (6,10)) p_6
     (fun e he => by simpa [gradedRow] using G3ok e he) (by decide +kernel)
+set_option maxRecDepth 100000 in
+set_option maxHeartbeats 0 in
 lemma p_9 : Imp [] 9 9 :=
   imp_okEG1 (e := (9,9)) (Q := pr P3 9) (Q1 := pr G3 9) (by decide +kernel)
     (fun e he => P3ok e (List.mem_of_mem_filter he)) (fun e he => G3ok e (List.mem_of_mem_filter he))
+set_option maxRecDepth 100000 in
+set_option maxHeartbeats 0 in
 lemma g_9 : HasGrade 1 (9,9) :=
   checkedGrade (before := G3) (e := (9,9)) p_9
     (fun e he => by simpa [gradedRow] using G3ok e he) (by decide +kernel)
+set_option maxRecDepth 100000 in
+set_option maxHeartbeats 0 in
 lemma p_10 : Imp [] 10 11 :=
   imp_okEG1 (e := (10,11)) (Q := pr P3 10) (Q1 := pr G3 10) (by decide +kernel)
     (fun e he => P3ok e (List.mem_of_mem_filter he)) (fun e he => G3ok e (List.mem_of_mem_filter he))
+set_option maxRecDepth 100000 in
+set_option maxHeartbeats 0 in
 lemma g_10 : HasGrade 1 (10,11) :=
   checkedGrade (before := G3) (e := (10,11)) p_10
     (fun e he => by simpa [gradedRow] using G3ok e he) (by decide +kernel)
+set_option maxRecDepth 100000 in
+set_option maxHeartbeats 0 in
 lemma p_12 : Imp [] 12 10 :=
   imp_okEG1 (e := (12,10)) (Q := pr P3 12) (Q1 := pr G3 12) (by decide +kernel)
     (fun e he => P3ok e (List.mem_of_mem_filter he)) (fun e he => G3ok e (List.mem_of_mem_filter he))
+set_option maxRecDepth 100000 in
+set_option maxHeartbeats 0 in
 lemma g_12 : HasGrade 1 (12,10) :=
   checkedGrade (before := G3) (e := (12,10)) p_12
     (fun e he => by simpa [gradedRow] using G3ok e he) (by decide +kernel)
+set_option maxRecDepth 100000 in
+set_option maxHeartbeats 0 in
 lemma p_17 : Imp [] 17 11 :=
   imp_okEG1 (e := (17,11)) (Q := pr P3 17) (Q1 := pr G3 17) (by decide +kernel)
     (fun e he => P3ok e (List.mem_of_mem_filter he)) (fun e he => G3ok e (List.mem_of_mem_filter he))
+set_option maxRecDepth 100000 in
+set_option maxHeartbeats 0 in
 lemma g_17 : HasGrade 1 (17,11) :=
   checkedGrade (before := G3) (e := (17,11)) p_17
     (fun e he => by simpa [gradedRow] using G3ok e he) (by decide +kernel)
+set_option maxRecDepth 100000 in
+set_option maxHeartbeats 0 in
 lemma p_18 : Imp [] 18 11 :=
   imp_okEG1 (e := (18,11)) (Q := pr P3 18) (Q1 := pr G3 18) (by decide +kernel)
     (fun e he => P3ok e (List.mem_of_mem_filter he)) (fun e he => G3ok e (List.mem_of_mem_filter he))
+set_option maxRecDepth 100000 in
+set_option maxHeartbeats 0 in
 lemma g_18 : HasGrade 1 (18,11) :=
   checkedGrade (before := G3) (e := (18,11)) p_18
     (fun e he => by simpa [gradedRow] using G3ok e he) (by decide +kernel)
+set_option maxRecDepth 100000 in
+set_option maxHeartbeats 0 in
 lemma p_20 : Imp [] 20 11 :=
   imp_okEG1 (e := (20,11)) (Q := pr P3 20) (Q1 := pr G3 20) (by decide +kernel)
     (fun e he => P3ok e (List.mem_of_mem_filter he)) (fun e he => G3ok e (List.mem_of_mem_filter he))
+set_option maxRecDepth 100000 in
+set_option maxHeartbeats 0 in
 lemma g_20 : HasGrade 1 (20,11) :=
   checkedGrade (before := G3) (e := (20,11)) p_20
     (fun e he => by simpa [gradedRow] using G3ok e he) (by decide +kernel)
+set_option maxRecDepth 100000 in
+set_option maxHeartbeats 0 in
 lemma p_24 : Imp [] 24 11 :=
   imp_okEG1 (e := (24,11)) (Q := pr P3 24) (Q1 := pr G3 24) (by decide +kernel)
     (fun e he => P3ok e (List.mem_of_mem_filter he)) (fun e he => G3ok e (List.mem_of_mem_filter he))
+set_option maxRecDepth 100000 in
+set_option maxHeartbeats 0 in
 lemma g_24 : HasGrade 1 (24,11) :=
   checkedGrade (before := G3) (e := (24,11)) p_24
     (fun e he => by simpa [gradedRow] using G3ok e he) (by decide +kernel)
+set_option maxRecDepth 100000 in
+set_option maxHeartbeats 0 in
 lemma p_33 : Imp [] 33 9 :=
   imp_okEG1 (e := (33,9)) (Q := pr P3 33) (Q1 := pr G3 33) (by decide +kernel)
     (fun e he => P3ok e (List.mem_of_mem_filter he)) (fun e he => G3ok e (List.mem_of_mem_filter he))
+set_option maxRecDepth 100000 in
+set_option maxHeartbeats 0 in
 lemma g_33 : HasGrade 1 (33,9) :=
   checkedGrade (before := G3) (e := (33,9)) p_33
     (fun e he => by simpa [gradedRow] using G3ok e he) (by decide +kernel)
+set_option maxRecDepth 100000 in
+set_option maxHeartbeats 0 in
 lemma p_34 : Imp [] 34 10 :=
   imp_okEG1 (e := (34,10)) (Q := pr P3 34) (Q1 := pr G3 34) (by decide +kernel)
     (fun e he => P3ok e (List.mem_of_mem_filter he)) (fun e he => G3ok e (List.mem_of_mem_filter he))
+set_option maxRecDepth 100000 in
+set_option maxHeartbeats 0 in
 lemma g_34 : HasGrade 1 (34,10) :=
   checkedGrade (before := G3) (e := (34,10)) p_34
     (fun e he => by simpa [gradedRow] using G3ok e he) (by decide +kernel)
+set_option maxRecDepth 100000 in
+set_option maxHeartbeats 0 in
 lemma p_36 : Imp [] 36 10 :=
   imp_okEG1 (e := (36,10)) (Q := pr P3 36) (Q1 := pr G3 36) (by decide +kernel)
     (fun e he => P3ok e (List.mem_of_mem_filter he)) (fun e he => G3ok e (List.mem_of_mem_filter he))
+set_option maxRecDepth 100000 in
+set_option maxHeartbeats 0 in
 lemma g_36 : HasGrade 1 (36,10) :=
   checkedGrade (before := G3) (e := (36,10)) p_36
     (fun e he => by simpa [gradedRow] using G3ok e he) (by decide +kernel)
+set_option maxRecDepth 100000 in
+set_option maxHeartbeats 0 in
 lemma p_40 : Imp [] 40 9 :=
   imp_okEG1 (e := (40,9)) (Q := pr P3 40) (Q1 := pr G3 40) (by decide +kernel)
     (fun e he => P3ok e (List.mem_of_mem_filter he)) (fun e he => G3ok e (List.mem_of_mem_filter he))
+set_option maxRecDepth 100000 in
+set_option maxHeartbeats 0 in
 lemma g_40 : HasGrade 1 (40,9) :=
   checkedGrade (before := G3) (e := (40,9)) p_40
     (fun e he => by simpa [gradedRow] using G3ok e he) (by decide +kernel)
+set_option maxRecDepth 100000 in
+set_option maxHeartbeats 0 in
 lemma p_48 : Imp [] 48 10 :=
   imp_okEG1 (e := (48,10)) (Q := pr P3 48) (Q1 := pr G3 48) (by decide +kernel)
     (fun e he => P3ok e (List.mem_of_mem_filter he)) (fun e he => G3ok e (List.mem_of_mem_filter he))
+set_option maxRecDepth 100000 in
+set_option maxHeartbeats 0 in
 lemma g_48 : HasGrade 1 (48,10) :=
   checkedGrade (before := G3) (e := (48,10)) p_48
     (fun e he => by simpa [gradedRow] using G3ok e he) (by decide +kernel)
+set_option maxRecDepth 100000 in
+set_option maxHeartbeats 0 in
 lemma p_65 : Imp [] 65 9 :=
   imp_okEG1 (e := (65,9)) (Q := pr P3 65) (Q1 := pr G3 65) (by decide +kernel)
     (fun e he => P3ok e (List.mem_of_mem_filter he)) (fun e he => G3ok e (List.mem_of_mem_filter he))
+set_option maxRecDepth 100000 in
+set_option maxHeartbeats 0 in
 lemma g_65 : HasGrade 1 (65,9) :=
   checkedGrade (before := G3) (e := (65,9)) p_65
     (fun e he => by simpa [gradedRow] using G3ok e he) (by decide +kernel)
+set_option maxRecDepth 100000 in
+set_option maxHeartbeats 0 in
 lemma p_66 : Imp [] 66 10 :=
   imp_okEG1 (e := (66,10)) (Q := pr P3 66) (Q1 := pr G3 66) (by decide +kernel)
     (fun e he => P3ok e (List.mem_of_mem_filter he)) (fun e he => G3ok e (List.mem_of_mem_filter he))
+set_option maxRecDepth 100000 in
+set_option maxHeartbeats 0 in
 lemma g_66 : HasGrade 1 (66,10) :=
   checkedGrade (before := G3) (e := (66,10)) p_66
     (fun e he => by simpa [gradedRow] using G3ok e he) (by decide +kernel)
+set_option maxRecDepth 100000 in
+set_option maxHeartbeats 0 in
 lemma p_68 : Imp [] 68 10 :=
   imp_okEG1 (e := (68,10)) (Q := pr P3 68) (Q1 := pr G3 68) (by decide +kernel)
     (fun e he => P3ok e (List.mem_of_mem_filter he)) (fun e he => G3ok e (List.mem_of_mem_filter he))
+set_option maxRecDepth 100000 in
+set_option maxHeartbeats 0 in
 lemma g_68 : HasGrade 1 (68,10) :=
   checkedGrade (before := G3) (e := (68,10)) p_68
     (fun e he => by simpa [gradedRow] using G3ok e he) (by decide +kernel)
+set_option maxRecDepth 100000 in
+set_option maxHeartbeats 0 in
 lemma p_72 : Imp [] 72 9 :=
   imp_okEG1 (e := (72,9)) (Q := pr P3 72) (Q1 := pr G3 72) (by decide +kernel)
     (fun e he => P3ok e (List.mem_of_mem_filter he)) (fun e he => G3ok e (List.mem_of_mem_filter he))
+set_option maxRecDepth 100000 in
+set_option maxHeartbeats 0 in
 lemma g_72 : HasGrade 1 (72,9) :=
   checkedGrade (before := G3) (e := (72,9)) p_72
     (fun e he => by simpa [gradedRow] using G3ok e he) (by decide +kernel)
+set_option maxRecDepth 100000 in
+set_option maxHeartbeats 0 in
 lemma p_80 : Imp [] 80 10 :=
   imp_okEG1 (e := (80,10)) (Q := pr P3 80) (Q1 := pr G3 80) (by decide +kernel)
     (fun e he => P3ok e (List.mem_of_mem_filter he)) (fun e he => G3ok e (List.mem_of_mem_filter he))
+set_option maxRecDepth 100000 in
+set_option maxHeartbeats 0 in
 lemma g_80 : HasGrade 1 (80,10) :=
   checkedGrade (before := G3) (e := (80,10)) p_80
     (fun e he => by simpa [gradedRow] using G3ok e he) (by decide +kernel)
+set_option maxRecDepth 100000 in
+set_option maxHeartbeats 0 in
 lemma p_96 : Imp [] 96 10 :=
   imp_okEG1 (e := (96,10)) (Q := pr P3 96) (Q1 := pr G3 96) (by decide +kernel)
     (fun e he => P3ok e (List.mem_of_mem_filter he)) (fun e he => G3ok e (List.mem_of_mem_filter he))
+set_option maxRecDepth 100000 in
+set_option maxHeartbeats 0 in
 lemma g_96 : HasGrade 1 (96,10) :=
   checkedGrade (before := G3) (e := (96,10)) p_96
     (fun e he => by simpa [gradedRow] using G3ok e he) (by decide +kernel)
+set_option maxRecDepth 100000 in
+set_option maxHeartbeats 0 in
 lemma p_129 : Imp [] 129 9 :=
   imp_okEG1 (e := (129,9)) (Q := pr P3 129) (Q1 := pr G3 129) (by decide +kernel)
     (fun e he => P3ok e (List.mem_of_mem_filter he)) (fun e he => G3ok e (List.mem_of_mem_filter he))
+set_option maxRecDepth 100000 in
+set_option maxHeartbeats 0 in
 lemma g_129 : HasGrade 1 (129,9) :=
   checkedGrade (before := G3) (e := (129,9)) p_129
     (fun e he => by simpa [gradedRow] using G3ok e he) (by decide +kernel)
+set_option maxRecDepth 100000 in
+set_option maxHeartbeats 0 in
 lemma p_130 : Imp [] 130 10 :=
   imp_okEG1 (e := (130,10)) (Q := pr P3 130) (Q1 := pr G3 130) (by decide +kernel)
     (fun e he => P3ok e (List.mem_of_mem_filter he)) (fun e he => G3ok e (List.mem_of_mem_filter he))
+set_option maxRecDepth 100000 in
+set_option maxHeartbeats 0 in
 lemma g_130 : HasGrade 1 (130,10) :=
   checkedGrade (before := G3) (e := (130,10)) p_130
     (fun e he => by simpa [gradedRow] using G3ok e he) (by decide +kernel)
+set_option maxRecDepth 100000 in
+set_option maxHeartbeats 0 in
 lemma p_132 : Imp [] 132 10 :=
   imp_okEG1 (e := (132,10)) (Q := pr P3 132) (Q1 := pr G3 132) (by decide +kernel)
     (fun e he => P3ok e (List.mem_of_mem_filter he)) (fun e he => G3ok e (List.mem_of_mem_filter he))
+set_option maxRecDepth 100000 in
+set_option maxHeartbeats 0 in
 lemma g_132 : HasGrade 1 (132,10) :=
   checkedGrade (before := G3) (e := (132,10)) p_132
     (fun e he => by simpa [gradedRow] using G3ok e he) (by decide +kernel)
+set_option maxRecDepth 100000 in
+set_option maxHeartbeats 0 in
 lemma p_136 : Imp [] 136 9 :=
   imp_okEG1 (e := (136,9)) (Q := pr P3 136) (Q1 := pr G3 136) (by decide +kernel)
     (fun e he => P3ok e (List.mem_of_mem_filter he)) (fun e he => G3ok e (List.mem_of_mem_filter he))
+set_option maxRecDepth 100000 in
+set_option maxHeartbeats 0 in
 lemma g_136 : HasGrade 1 (136,9) :=
   checkedGrade (before := G3) (e := (136,9)) p_136
     (fun e he => by simpa [gradedRow] using G3ok e he) (by decide +kernel)
+set_option maxRecDepth 100000 in
+set_option maxHeartbeats 0 in
 lemma p_144 : Imp [] 144 10 :=
   imp_okEG1 (e := (144,10)) (Q := pr P3 144) (Q1 := pr G3 144) (by decide +kernel)
     (fun e he => P3ok e (List.mem_of_mem_filter he)) (fun e he => G3ok e (List.mem_of_mem_filter he))
+set_option maxRecDepth 100000 in
+set_option maxHeartbeats 0 in
 lemma g_144 : HasGrade 1 (144,10) :=
   checkedGrade (before := G3) (e := (144,10)) p_144
     (fun e he => by simpa [gradedRow] using G3ok e he) (by decide +kernel)
+set_option maxRecDepth 100000 in
+set_option maxHeartbeats 0 in
 lemma p_160 : Imp [] 160 10 :=
   imp_okEG1 (e := (160,10)) (Q := pr P3 160) (Q1 := pr G3 160) (by decide +kernel)
     (fun e he => P3ok e (List.mem_of_mem_filter he)) (fun e he => G3ok e (List.mem_of_mem_filter he))
+set_option maxRecDepth 100000 in
+set_option maxHeartbeats 0 in
 lemma g_160 : HasGrade 1 (160,10) :=
   checkedGrade (before := G3) (e := (160,10)) p_160
     (fun e he => by simpa [gradedRow] using G3ok e he) (by decide +kernel)
+set_option maxRecDepth 100000 in
+set_option maxHeartbeats 0 in
 lemma p_192 : Imp [] 192 10 :=
   imp_okEG1 (e := (192,10)) (Q := pr P3 192) (Q1 := pr G3 192) (by decide +kernel)
     (fun e he => P3ok e (List.mem_of_mem_filter he)) (fun e he => G3ok e (List.mem_of_mem_filter he))
+set_option maxRecDepth 100000 in
+set_option maxHeartbeats 0 in
 lemma g_192 : HasGrade 1 (192,10) :=
   checkedGrade (before := G3) (e := (192,10)) p_192
     (fun e he => by simpa [gradedRow] using G3ok e he) (by decide +kernel)
+set_option maxRecDepth 100000 in
+set_option maxHeartbeats 0 in
 def P2 : List (ℕ × ℕ) := [(3,10), (5,11), (6,10), (9,9), (10,11), (12,10), (17,11), (18,11), (20,11), (24,11), (33,9), (34,10), (36,10), (40,9), (48,10), (65,9), (66,10), (68,10), (72,9), (80,10), (96,10), (129,9), (130,10), (132,10), (136,9), (144,10), (160,10), (192,10)] ++ P3
+set_option maxRecDepth 100000 in
+set_option maxHeartbeats 0 in
 lemma P2ok : ∀ e ∈ P2, Imp [] e.1 e.2 := consFloor p_3 (consFloor p_5 (consFloor p_6 (consFloor p_9 (consFloor p_10 (consFloor p_12 (consFloor p_17 (consFloor p_18 (consFloor p_20 (consFloor p_24 (consFloor p_33 (consFloor p_34 (consFloor p_36 (consFloor p_40 (consFloor p_48 (consFloor p_65 (consFloor p_66 (consFloor p_68 (consFloor p_72 (consFloor p_80 (consFloor p_96 (consFloor p_129 (consFloor p_130 (consFloor p_132 (consFloor p_136 (consFloor p_144 (consFloor p_160 (consFloor p_192 (P3ok))))))))))))))))))))))))))))
+set_option maxRecDepth 100000 in
+set_option maxHeartbeats 0 in
 def G2 : List (ℕ × ℕ) := [(3,10), (5,11), (6,10), (9,9), (10,11), (12,10), (17,11), (18,11), (20,11), (24,11), (33,9), (34,10), (36,10), (40,9), (48,10), (65,9), (66,10), (68,10), (72,9), (80,10), (96,10), (129,9), (130,10), (132,10), (136,9), (144,10), (160,10), (192,10)] ++ G3
+set_option maxRecDepth 100000 in
+set_option maxHeartbeats 0 in
 lemma G2ok : ∀ e ∈ G2, HasGrade 1 e := consGrade g_3 (consGrade g_5 (consGrade g_6 (consGrade g_9 (consGrade g_10 (consGrade g_12 (consGrade g_17 (consGrade g_18 (consGrade g_20 (consGrade g_24 (consGrade g_33 (consGrade g_34 (consGrade g_36 (consGrade g_40 (consGrade g_48 (consGrade g_65 (consGrade g_66 (consGrade g_68 (consGrade g_72 (consGrade g_80 (consGrade g_96 (consGrade g_129 (consGrade g_130 (consGrade g_132 (consGrade g_136 (consGrade g_144 (consGrade g_160 (consGrade g_192 (G3ok))))))))))))))))))))))))))))
 end PEqualNP.Outside.L_meta_59755
 
 namespace PEqualNP.Outside.L_meta_59755
-set_option maxRecDepth 100000
-set_option maxHeartbeats 0
+set_option maxRecDepth 100000 in
+set_option maxHeartbeats 0 in
 lemma p_1 : Imp [] 1 12 :=
   imp_okEG1 (e := (1,12)) (Q := pr P2 1) (Q1 := pr G2 1) (by decide +kernel)
     (fun e he => P2ok e (List.mem_of_mem_filter he)) (fun e he => G2ok e (List.mem_of_mem_filter he))
+set_option maxRecDepth 100000 in
+set_option maxHeartbeats 0 in
 lemma g_1 : HasGrade 1 (1,12) :=
   checkedGrade (before := G2) (e := (1,12)) p_1
     (fun e he => by simpa [gradedRow] using G2ok e he) (by decide +kernel)
+set_option maxRecDepth 100000 in
+set_option maxHeartbeats 0 in
 lemma p_2 : Imp [] 2 13 :=
   imp_okEG1 (e := (2,13)) (Q := pr P2 2) (Q1 := pr G2 2) (by decide +kernel)
     (fun e he => P2ok e (List.mem_of_mem_filter he)) (fun e he => G2ok e (List.mem_of_mem_filter he))
+set_option maxRecDepth 100000 in
+set_option maxHeartbeats 0 in
 lemma g_2 : HasGrade 1 (2,13) :=
   checkedGrade (before := G2) (e := (2,13)) p_2
     (fun e he => by simpa [gradedRow] using G2ok e he) (by decide +kernel)
+set_option maxRecDepth 100000 in
+set_option maxHeartbeats 0 in
 lemma p_4 : Imp [] 4 13 :=
   imp_okEG1 (e := (4,13)) (Q := pr P2 4) (Q1 := pr G2 4) (by decide +kernel)
     (fun e he => P2ok e (List.mem_of_mem_filter he)) (fun e he => G2ok e (List.mem_of_mem_filter he))
+set_option maxRecDepth 100000 in
+set_option maxHeartbeats 0 in
 lemma g_4 : HasGrade 1 (4,13) :=
   checkedGrade (before := G2) (e := (4,13)) p_4
     (fun e he => by simpa [gradedRow] using G2ok e he) (by decide +kernel)
+set_option maxRecDepth 100000 in
+set_option maxHeartbeats 0 in
 lemma p_8 : Imp [] 8 12 :=
   imp_okEG1 (e := (8,12)) (Q := pr P2 8) (Q1 := pr G2 8) (by decide +kernel)
     (fun e he => P2ok e (List.mem_of_mem_filter he)) (fun e he => G2ok e (List.mem_of_mem_filter he))
+set_option maxRecDepth 100000 in
+set_option maxHeartbeats 0 in
 lemma g_8 : HasGrade 1 (8,12) :=
   checkedGrade (before := G2) (e := (8,12)) p_8
     (fun e he => by simpa [gradedRow] using G2ok e he) (by decide +kernel)
+set_option maxRecDepth 100000 in
+set_option maxHeartbeats 0 in
 lemma p_16 : Imp [] 16 13 :=
   imp_okEG1 (e := (16,13)) (Q := pr P2 16) (Q1 := pr G2 16) (by decide +kernel)
     (fun e he => P2ok e (List.mem_of_mem_filter he)) (fun e he => G2ok e (List.mem_of_mem_filter he))
+set_option maxRecDepth 100000 in
+set_option maxHeartbeats 0 in
 lemma g_16 : HasGrade 1 (16,13) :=
   checkedGrade (before := G2) (e := (16,13)) p_16
     (fun e he => by simpa [gradedRow] using G2ok e he) (by decide +kernel)
+set_option maxRecDepth 100000 in
+set_option maxHeartbeats 0 in
 lemma p_32 : Imp [] 32 12 :=
   imp_okEG1 (e := (32,12)) (Q := pr P2 32) (Q1 := pr G2 32) (by decide +kernel)
     (fun e he => P2ok e (List.mem_of_mem_filter he)) (fun e he => G2ok e (List.mem_of_mem_filter he))
+set_option maxRecDepth 100000 in
+set_option maxHeartbeats 0 in
 lemma g_32 : HasGrade 1 (32,12) :=
   checkedGrade (before := G2) (e := (32,12)) p_32
     (fun e he => by simpa [gradedRow] using G2ok e he) (by decide +kernel)
+set_option maxRecDepth 100000 in
+set_option maxHeartbeats 0 in
 lemma p_64 : Imp [] 64 12 :=
   imp_okEG1 (e := (64,12)) (Q := pr P2 64) (Q1 := pr G2 64) (by decide +kernel)
     (fun e he => P2ok e (List.mem_of_mem_filter he)) (fun e he => G2ok e (List.mem_of_mem_filter he))
+set_option maxRecDepth 100000 in
+set_option maxHeartbeats 0 in
 lemma g_64 : HasGrade 1 (64,12) :=
   checkedGrade (before := G2) (e := (64,12)) p_64
     (fun e he => by simpa [gradedRow] using G2ok e he) (by decide +kernel)
+set_option maxRecDepth 100000 in
+set_option maxHeartbeats 0 in
 lemma p_128 : Imp [] 128 12 :=
   imp_okEG1 (e := (128,12)) (Q := pr P2 128) (Q1 := pr G2 128) (by decide +kernel)
     (fun e he => P2ok e (List.mem_of_mem_filter he)) (fun e he => G2ok e (List.mem_of_mem_filter he))
+set_option maxRecDepth 100000 in
+set_option maxHeartbeats 0 in
 lemma g_128 : HasGrade 1 (128,12) :=
   checkedGrade (before := G2) (e := (128,12)) p_128
     (fun e he => by simpa [gradedRow] using G2ok e he) (by decide +kernel)
+set_option maxRecDepth 100000 in
+set_option maxHeartbeats 0 in
 def P1 : List (ℕ × ℕ) := [(1,12), (2,13), (4,13), (8,12), (16,13), (32,12), (64,12), (128,12)] ++ P2
+set_option maxRecDepth 100000 in
+set_option maxHeartbeats 0 in
 lemma P1ok : ∀ e ∈ P1, Imp [] e.1 e.2 := consFloor p_1 (consFloor p_2 (consFloor p_4 (consFloor p_8 (consFloor p_16 (consFloor p_32 (consFloor p_64 (consFloor p_128 (P2ok))))))))
+set_option maxRecDepth 100000 in
+set_option maxHeartbeats 0 in
 def G1 : List (ℕ × ℕ) := [(1,12), (2,13), (4,13), (8,12), (16,13), (32,12), (64,12), (128,12)] ++ G2
+set_option maxRecDepth 100000 in
+set_option maxHeartbeats 0 in
 lemma G1ok : ∀ e ∈ G1, HasGrade 1 e := consGrade g_1 (consGrade g_2 (consGrade g_4 (consGrade g_8 (consGrade g_16 (consGrade g_32 (consGrade g_64 (consGrade g_128 (G2ok))))))))
 end PEqualNP.Outside.L_meta_59755
 
-open PEqualNP.Outside.L_meta_59755 in
-theorem PEqualNP.Outside.L_meta_59755.finish
+namespace PEqualNP.Outside.L_meta_59755
+
+lemma finish
     (floor : Imp [] 0 15)
     (reject : ∀ S : Finset ℕ, (S : Set ℕ) ⊆ WZ [] 0 → Live Z0 (mz 0) (tz 0) 15 1 S → False) :
   ∀ (gates : List PEqualNP.CircuitLowerBounds.Gate) (o : ℕ), (∀ g ∈ gates, (g.op = PEqualNP.CircuitLowerBounds.GateOp.and ∨ g.op = PEqualNP.CircuitLowerBounds.GateOp.or ∨ g.op = PEqualNP.CircuitLowerBounds.GateOp.not) ∧ g.inputs.length ≤ 2) → (∀ i j : Fin gates.length, (gates.get i).op = PEqualNP.CircuitLowerBounds.GateOp.not → (gates.get j).op = PEqualNP.CircuitLowerBounds.GateOp.not → i = j) → (∀ x : Fin 8 → Bool, PEqualNP.CircuitLowerBounds.Circuit.eval ⟨gates, o⟩ (List.ofFn x) = decide (∃ i < ([0, 2, 0, 3, 1, 3, 1, 4, 2, 4, 0, 5, 1, 5, 2, 5, 3, 5, 0, 6, 1, 6, 2, 6, 3, 6, 5, 6, 0, 7, 1, 7, 2, 7, 3, 7, 5, 7, 6, 7] : List ℕ).length / 2, (List.ofFn x).getD (([0, 2, 0, 3, 1, 3, 1, 4, 2, 4, 0, 5, 1, 5, 2, 5, 3, 5, 0, 6, 1, 6, 2, 6, 3, 6, 5, 6, 0, 7, 1, 7, 2, 7, 3, 7, 5, 7, 6, 7] : List ℕ).getD (2 * i) 0) false = true ∧ (List.ofFn x).getD (([0, 2, 0, 3, 1, 3, 1, 4, 2, 4, 0, 5, 1, 5, 2, 5, 3, 5, 0, 6, 1, 6, 2, 6, 3, 6, 5, 6, 0, 7, 1, 7, 2, 7, 3, 7, 5, 7, 6, 7] : List ℕ).getD (2 * i + 1) 0) false = true)) → ∃ (gates' : List PEqualNP.CircuitLowerBounds.Gate) (o' : ℕ), (∀ g ∈ gates', (g.op = PEqualNP.CircuitLowerBounds.GateOp.and ∨ g.op = PEqualNP.CircuitLowerBounds.GateOp.or) ∧ g.inputs.length ≤ 2) ∧ gates'.length ≤ gates.length ∧ ∀ x : Fin 8 → Bool, PEqualNP.CircuitLowerBounds.Circuit.eval ⟨gates', o'⟩ (List.ofFn x) = decide (∃ i < ([0, 2, 0, 3, 1, 3, 1, 4, 2, 4, 0, 5, 1, 5, 2, 5, 3, 5, 0, 6, 1, 6, 2, 6, 3, 6, 5, 6, 0, 7, 1, 7, 2, 7, 3, 7, 5, 7, 6, 7] : List ℕ).length / 2, (List.ofFn x).getD (([0, 2, 0, 3, 1, 3, 1, 4, 2, 4, 0, 5, 1, 5, 2, 5, 3, 5, 0, 6, 1, 6, 2, 6, 3, 6, 5, 6, 0, 7, 1, 7, 2, 7, 3, 7, 5, 7, 6, 7] : List ℕ).getD (2 * i) 0) false = true ∧ (List.ofFn x).getD (([0, 2, 0, 3, 1, 3, 1, 4, 2, 4, 0, 5, 1, 5, 2, 5, 3, 5, 0, 6, 1, 6, 2, 6, 3, 6, 5, 6, 0, 7, 1, 7, 2, 7, 3, 7, 5, 7, 6, 7] : List ℕ).getD (2 * i + 1) 0) false = true) := by
@@ -6716,47 +7398,125 @@ theorem PEqualNP.Outside.L_meta_59755.finish
     obtain ⟨gs, out, hm, hlen, eval⟩ := compareShort (by omega) hq (hu.trans (countNotAtMostOne gates one)) st floor reject
     exact ⟨gs, out, hm, hlen, fun x => (eval x).trans (dec_f x).symm⟩
 
+end PEqualNP.Outside.L_meta_59755
+
 namespace PEqualNP.Outside.L_meta_59755
-set_option maxRecDepth 100000
-set_option maxHeartbeats 0
+set_option maxRecDepth 100000 in
+set_option maxHeartbeats 0 in
 def floor0Cases : List (ℕ × ℕ) := [(0x3f,0), (0xfc0,0), (0x3f000,0), (0xfc0000,0), (0x3f000000,0), (0xfc0000000,0), (0x3f000000000,0), (0xfc0000000000,0), (0x3f000000000000,0), (0xfc0000000000000,0), (0x3f000000000000000,0), (0xfc0000000000000000,0), (0x3f000000000000000000,0), (0xfc0000000000000000000,0), (0x3f000000000000000000000,0), (0xfc0000000000000000000000,0), (0x3f000000000000000000000000,0), (0xfc0000000000000000000000000,0), (0x3f000000000000000000000000000,0), (0xfc0000000000000000000000000000,0), (0x3f000000000000000000000000000000,0), (0xfc0000000000000000000000000000000,0), (0x3f000000000000000000000000000000000,0), (0xfc0000000000000000000000000000000000,0), (0x3f000000000000000000000000000000000000,0), (0xfc0000000000000000000000000000000000000,0), (0x3f000000000000000000000000000000000000000,0), (0xfc0000000000000000000000000000000000000000,0), (0x3f000000000000000000000000000000000000000000,0), (0xfc0000000000000000000000000000000000000000000,0), (0x3f000000000000000000000000000000000000000000000,0), (0xfc0000000000000000000000000000000000000000000000,0), (0x3f000000000000000000000000000000000000000000000000,0), (0xfc0000000000000000000000000000000000000000000000000,0), (0x3f000000000000000000000000000000000000000000000000000,0), (0x3c0000000000000000000000000000000000000000000000000000,1)]
+set_option maxRecDepth 100000 in
+set_option maxHeartbeats 0 in
 lemma floor0Cover : mFull floor0Cases = true := by decide +kernel
+set_option maxRecDepth 100000 in
+set_option maxHeartbeats 0 in
 lemma floor0Check0 : chk [] P1 0 14 0 0x3f 0 = false := by decide +kernel
+set_option maxRecDepth 100000 in
+set_option maxHeartbeats 0 in
 lemma floor0Check1 : chk [] P1 0 14 0 0xfc0 0 = false := by decide +kernel
+set_option maxRecDepth 100000 in
+set_option maxHeartbeats 0 in
 lemma floor0Check2 : chk [] P1 0 14 0 0x3f000 0 = false := by decide +kernel
+set_option maxRecDepth 100000 in
+set_option maxHeartbeats 0 in
 lemma floor0Check3 : chk [] P1 0 14 0 0xfc0000 0 = false := by decide +kernel
+set_option maxRecDepth 100000 in
+set_option maxHeartbeats 0 in
 lemma floor0Check4 : chk [] P1 0 14 0 0x3f000000 0 = false := by decide +kernel
+set_option maxRecDepth 100000 in
+set_option maxHeartbeats 0 in
 lemma floor0Check5 : chk [] P1 0 14 0 0xfc0000000 0 = false := by decide +kernel
+set_option maxRecDepth 100000 in
+set_option maxHeartbeats 0 in
 lemma floor0Check6 : chk [] P1 0 14 0 0x3f000000000 0 = false := by decide +kernel
+set_option maxRecDepth 100000 in
+set_option maxHeartbeats 0 in
 lemma floor0Check7 : chk [] P1 0 14 0 0xfc0000000000 0 = false := by decide +kernel
+set_option maxRecDepth 100000 in
+set_option maxHeartbeats 0 in
 lemma floor0Check8 : chk [] P1 0 14 0 0x3f000000000000 0 = false := by decide +kernel
+set_option maxRecDepth 100000 in
+set_option maxHeartbeats 0 in
 lemma floor0Check9 : chk [] P1 0 14 0 0xfc0000000000000 0 = false := by decide +kernel
+set_option maxRecDepth 100000 in
+set_option maxHeartbeats 0 in
 lemma floor0Check10 : chk [] P1 0 14 0 0x3f000000000000000 0 = false := by decide +kernel
+set_option maxRecDepth 100000 in
+set_option maxHeartbeats 0 in
 lemma floor0Check11 : chk [] P1 0 14 0 0xfc0000000000000000 0 = false := by decide +kernel
+set_option maxRecDepth 100000 in
+set_option maxHeartbeats 0 in
 lemma floor0Check12 : chk [] P1 0 14 0 0x3f000000000000000000 0 = false := by decide +kernel
+set_option maxRecDepth 100000 in
+set_option maxHeartbeats 0 in
 lemma floor0Check13 : chk [] P1 0 14 0 0xfc0000000000000000000 0 = false := by decide +kernel
+set_option maxRecDepth 100000 in
+set_option maxHeartbeats 0 in
 lemma floor0Check14 : chk [] P1 0 14 0 0x3f000000000000000000000 0 = false := by decide +kernel
+set_option maxRecDepth 100000 in
+set_option maxHeartbeats 0 in
 lemma floor0Check15 : chk [] P1 0 14 0 0xfc0000000000000000000000 0 = false := by decide +kernel
+set_option maxRecDepth 100000 in
+set_option maxHeartbeats 0 in
 lemma floor0Check16 : chk [] P1 0 14 0 0x3f000000000000000000000000 0 = false := by decide +kernel
+set_option maxRecDepth 100000 in
+set_option maxHeartbeats 0 in
 lemma floor0Check17 : chk [] P1 0 14 0 0xfc0000000000000000000000000 0 = false := by decide +kernel
+set_option maxRecDepth 100000 in
+set_option maxHeartbeats 0 in
 lemma floor0Check18 : chk [] P1 0 14 0 0x3f000000000000000000000000000 0 = false := by decide +kernel
+set_option maxRecDepth 100000 in
+set_option maxHeartbeats 0 in
 lemma floor0Check19 : chk [] P1 0 14 0 0xfc0000000000000000000000000000 0 = false := by decide +kernel
+set_option maxRecDepth 100000 in
+set_option maxHeartbeats 0 in
 lemma floor0Check20 : chk [] P1 0 14 0 0x3f000000000000000000000000000000 0 = false := by decide +kernel
+set_option maxRecDepth 100000 in
+set_option maxHeartbeats 0 in
 lemma floor0Check21 : chk [] P1 0 14 0 0xfc0000000000000000000000000000000 0 = false := by decide +kernel
+set_option maxRecDepth 100000 in
+set_option maxHeartbeats 0 in
 lemma floor0Check22 : chk [] P1 0 14 0 0x3f000000000000000000000000000000000 0 = false := by decide +kernel
+set_option maxRecDepth 100000 in
+set_option maxHeartbeats 0 in
 lemma floor0Check23 : chk [] P1 0 14 0 0xfc0000000000000000000000000000000000 0 = false := by decide +kernel
+set_option maxRecDepth 100000 in
+set_option maxHeartbeats 0 in
 lemma floor0Check24 : chk [] P1 0 14 0 0x3f000000000000000000000000000000000000 0 = false := by decide +kernel
+set_option maxRecDepth 100000 in
+set_option maxHeartbeats 0 in
 lemma floor0Check25 : chk [] P1 0 14 0 0xfc0000000000000000000000000000000000000 0 = false := by decide +kernel
+set_option maxRecDepth 100000 in
+set_option maxHeartbeats 0 in
 lemma floor0Check26 : chk [] P1 0 14 0 0x3f000000000000000000000000000000000000000 0 = false := by decide +kernel
+set_option maxRecDepth 100000 in
+set_option maxHeartbeats 0 in
 lemma floor0Check27 : chk [] P1 0 14 0 0xfc0000000000000000000000000000000000000000 0 = false := by decide +kernel
+set_option maxRecDepth 100000 in
+set_option maxHeartbeats 0 in
 lemma floor0Check28 : chk [] P1 0 14 0 0x3f000000000000000000000000000000000000000000 0 = false := by decide +kernel
+set_option maxRecDepth 100000 in
+set_option maxHeartbeats 0 in
 lemma floor0Check29 : chk [] P1 0 14 0 0xfc0000000000000000000000000000000000000000000 0 = false := by decide +kernel
+set_option maxRecDepth 100000 in
+set_option maxHeartbeats 0 in
 lemma floor0Check30 : chk [] P1 0 14 0 0x3f000000000000000000000000000000000000000000000 0 = false := by decide +kernel
+set_option maxRecDepth 100000 in
+set_option maxHeartbeats 0 in
 lemma floor0Check31 : chk [] P1 0 14 0 0xfc0000000000000000000000000000000000000000000000 0 = false := by decide +kernel
+set_option maxRecDepth 100000 in
+set_option maxHeartbeats 0 in
 lemma floor0Check32 : chk [] P1 0 14 0 0x3f000000000000000000000000000000000000000000000000 0 = false := by decide +kernel
+set_option maxRecDepth 100000 in
+set_option maxHeartbeats 0 in
 lemma floor0Check33 : chk [] P1 0 14 0 0xfc0000000000000000000000000000000000000000000000000 0 = false := by decide +kernel
+set_option maxRecDepth 100000 in
+set_option maxHeartbeats 0 in
 lemma floor0Check34 : chk [] P1 0 14 0 0x3f000000000000000000000000000000000000000000000000000 0 = false := by decide +kernel
+set_option maxRecDepth 100000 in
+set_option maxHeartbeats 0 in
 lemma floor0Check35 : chk [] P1 0 14 0 0x3c0000000000000000000000000000000000000000000000000000 1 = false := by decide +kernel
+set_option maxRecDepth 100000 in
+set_option maxHeartbeats 0 in
 lemma floor0All : ∀ p ∈ floor0Cases, chk [] P1 0 14 0 p.1 p.2 = false := by
   intro p hp
   simp only [floor0Cases, List.mem_cons, List.not_mem_nil, or_false] at hp
@@ -6797,44 +7557,122 @@ lemma floor0All : ∀ p ∈ floor0Cases, chk [] P1 0 14 0 p.1 p.2 = false := by
   · exact floor0Check33
   · exact floor0Check34
   · exact floor0Check35
+set_option maxRecDepth 100000 in
+set_option maxHeartbeats 0 in
 def floor1Cases : List (ℕ × ℕ) := [(0x3f,0), (0xfc0,0), (0x3f000,0), (0xfc0000,0), (0x3f000000,0), (0xfc0000000,0), (0x3f000000000,0), (0xfc0000000000,0), (0x3f000000000000,0), (0xfc0000000000000,0), (0x3f000000000000000,0), (0xfc0000000000000000,0), (0x3f000000000000000000,0), (0xfc0000000000000000000,0), (0x3f000000000000000000000,0), (0xfc0000000000000000000000,0), (0x3f000000000000000000000000,0), (0xfc0000000000000000000000000,0), (0x3f000000000000000000000000000,0), (0xfc0000000000000000000000000000,0), (0x3f000000000000000000000000000000,0), (0xfc0000000000000000000000000000000,0), (0x3f000000000000000000000000000000000,0), (0xfc0000000000000000000000000000000000,0), (0x3f000000000000000000000000000000000000,0), (0xfc0000000000000000000000000000000000000,0), (0x3f000000000000000000000000000000000000000,0), (0xfc0000000000000000000000000000000000000000,0), (0x3f000000000000000000000000000000000000000000,0), (0xfc0000000000000000000000000000000000000000000,0), (0x3f000000000000000000000000000000000000000000000,0), (0xfc0000000000000000000000000000000000000000000000,0), (0x3f000000000000000000000000000000000000000000000000,0), (0xfc0000000000000000000000000000000000000000000000000,0), (0x3f000000000000000000000000000000000000000000000000000,0), (0x3c0000000000000000000000000000000000000000000000000000,1)]
+set_option maxRecDepth 100000 in
+set_option maxHeartbeats 0 in
 lemma floor1Cover : mFull floor1Cases = true := by decide +kernel
+set_option maxRecDepth 100000 in
+set_option maxHeartbeats 0 in
 lemma floor1Check0 : BinarySearch.chk [] G1 0 14 1 0x3f 0 = false := by decide +kernel
+set_option maxRecDepth 100000 in
+set_option maxHeartbeats 0 in
 lemma floor1Check1 : BinarySearch.chk [] G1 0 14 1 0xfc0 0 = false := by decide +kernel
+set_option maxRecDepth 100000 in
+set_option maxHeartbeats 0 in
 lemma floor1Check2 : BinarySearch.chk [] G1 0 14 1 0x3f000 0 = false := by decide +kernel
+set_option maxRecDepth 100000 in
+set_option maxHeartbeats 0 in
 lemma floor1Check3 : BinarySearch.chk [] G1 0 14 1 0xfc0000 0 = false := by decide +kernel
+set_option maxRecDepth 100000 in
+set_option maxHeartbeats 0 in
 lemma floor1Check4 : BinarySearch.chk [] G1 0 14 1 0x3f000000 0 = false := by decide +kernel
+set_option maxRecDepth 100000 in
+set_option maxHeartbeats 0 in
 lemma floor1Check5 : BinarySearch.chk [] G1 0 14 1 0xfc0000000 0 = false := by decide +kernel
+set_option maxRecDepth 100000 in
+set_option maxHeartbeats 0 in
 lemma floor1Check6 : BinarySearch.chk [] G1 0 14 1 0x3f000000000 0 = false := by decide +kernel
+set_option maxRecDepth 100000 in
+set_option maxHeartbeats 0 in
 lemma floor1Check7 : BinarySearch.chk [] G1 0 14 1 0xfc0000000000 0 = false := by decide +kernel
+set_option maxRecDepth 100000 in
+set_option maxHeartbeats 0 in
 lemma floor1Check8 : BinarySearch.chk [] G1 0 14 1 0x3f000000000000 0 = false := by decide +kernel
+set_option maxRecDepth 100000 in
+set_option maxHeartbeats 0 in
 lemma floor1Check9 : BinarySearch.chk [] G1 0 14 1 0xfc0000000000000 0 = false := by decide +kernel
+set_option maxRecDepth 100000 in
+set_option maxHeartbeats 0 in
 lemma floor1Check10 : BinarySearch.chk [] G1 0 14 1 0x3f000000000000000 0 = false := by decide +kernel
+set_option maxRecDepth 100000 in
+set_option maxHeartbeats 0 in
 lemma floor1Check11 : BinarySearch.chk [] G1 0 14 1 0xfc0000000000000000 0 = false := by decide +kernel
+set_option maxRecDepth 100000 in
+set_option maxHeartbeats 0 in
 lemma floor1Check12 : BinarySearch.chk [] G1 0 14 1 0x3f000000000000000000 0 = false := by decide +kernel
+set_option maxRecDepth 100000 in
+set_option maxHeartbeats 0 in
 lemma floor1Check13 : BinarySearch.chk [] G1 0 14 1 0xfc0000000000000000000 0 = false := by decide +kernel
+set_option maxRecDepth 100000 in
+set_option maxHeartbeats 0 in
 lemma floor1Check14 : BinarySearch.chk [] G1 0 14 1 0x3f000000000000000000000 0 = false := by decide +kernel
+set_option maxRecDepth 100000 in
+set_option maxHeartbeats 0 in
 lemma floor1Check15 : BinarySearch.chk [] G1 0 14 1 0xfc0000000000000000000000 0 = false := by decide +kernel
+set_option maxRecDepth 100000 in
+set_option maxHeartbeats 0 in
 lemma floor1Check16 : BinarySearch.chk [] G1 0 14 1 0x3f000000000000000000000000 0 = false := by decide +kernel
+set_option maxRecDepth 100000 in
+set_option maxHeartbeats 0 in
 lemma floor1Check17 : BinarySearch.chk [] G1 0 14 1 0xfc0000000000000000000000000 0 = false := by decide +kernel
+set_option maxRecDepth 100000 in
+set_option maxHeartbeats 0 in
 lemma floor1Check18 : BinarySearch.chk [] G1 0 14 1 0x3f000000000000000000000000000 0 = false := by decide +kernel
+set_option maxRecDepth 100000 in
+set_option maxHeartbeats 0 in
 lemma floor1Check19 : BinarySearch.chk [] G1 0 14 1 0xfc0000000000000000000000000000 0 = false := by decide +kernel
+set_option maxRecDepth 100000 in
+set_option maxHeartbeats 0 in
 lemma floor1Check20 : BinarySearch.chk [] G1 0 14 1 0x3f000000000000000000000000000000 0 = false := by decide +kernel
+set_option maxRecDepth 100000 in
+set_option maxHeartbeats 0 in
 lemma floor1Check21 : BinarySearch.chk [] G1 0 14 1 0xfc0000000000000000000000000000000 0 = false := by decide +kernel
+set_option maxRecDepth 100000 in
+set_option maxHeartbeats 0 in
 lemma floor1Check22 : BinarySearch.chk [] G1 0 14 1 0x3f000000000000000000000000000000000 0 = false := by decide +kernel
+set_option maxRecDepth 100000 in
+set_option maxHeartbeats 0 in
 lemma floor1Check23 : BinarySearch.chk [] G1 0 14 1 0xfc0000000000000000000000000000000000 0 = false := by decide +kernel
+set_option maxRecDepth 100000 in
+set_option maxHeartbeats 0 in
 lemma floor1Check24 : BinarySearch.chk [] G1 0 14 1 0x3f000000000000000000000000000000000000 0 = false := by decide +kernel
+set_option maxRecDepth 100000 in
+set_option maxHeartbeats 0 in
 lemma floor1Check25 : BinarySearch.chk [] G1 0 14 1 0xfc0000000000000000000000000000000000000 0 = false := by decide +kernel
+set_option maxRecDepth 100000 in
+set_option maxHeartbeats 0 in
 lemma floor1Check26 : BinarySearch.chk [] G1 0 14 1 0x3f000000000000000000000000000000000000000 0 = false := by decide +kernel
+set_option maxRecDepth 100000 in
+set_option maxHeartbeats 0 in
 lemma floor1Check27 : BinarySearch.chk [] G1 0 14 1 0xfc0000000000000000000000000000000000000000 0 = false := by decide +kernel
+set_option maxRecDepth 100000 in
+set_option maxHeartbeats 0 in
 lemma floor1Check28 : BinarySearch.chk [] G1 0 14 1 0x3f000000000000000000000000000000000000000000 0 = false := by decide +kernel
+set_option maxRecDepth 100000 in
+set_option maxHeartbeats 0 in
 lemma floor1Check29 : BinarySearch.chk [] G1 0 14 1 0xfc0000000000000000000000000000000000000000000 0 = false := by decide +kernel
+set_option maxRecDepth 100000 in
+set_option maxHeartbeats 0 in
 lemma floor1Check30 : BinarySearch.chk [] G1 0 14 1 0x3f000000000000000000000000000000000000000000000 0 = false := by decide +kernel
+set_option maxRecDepth 100000 in
+set_option maxHeartbeats 0 in
 lemma floor1Check31 : BinarySearch.chk [] G1 0 14 1 0xfc0000000000000000000000000000000000000000000000 0 = false := by decide +kernel
+set_option maxRecDepth 100000 in
+set_option maxHeartbeats 0 in
 lemma floor1Check32 : BinarySearch.chk [] G1 0 14 1 0x3f000000000000000000000000000000000000000000000000 0 = false := by decide +kernel
+set_option maxRecDepth 100000 in
+set_option maxHeartbeats 0 in
 lemma floor1Check33 : BinarySearch.chk [] G1 0 14 1 0xfc0000000000000000000000000000000000000000000000000 0 = false := by decide +kernel
+set_option maxRecDepth 100000 in
+set_option maxHeartbeats 0 in
 lemma floor1Check34 : BinarySearch.chk [] G1 0 14 1 0x3f000000000000000000000000000000000000000000000000000 0 = false := by decide +kernel
+set_option maxRecDepth 100000 in
+set_option maxHeartbeats 0 in
 lemma floor1Check35 : BinarySearch.chk [] G1 0 14 1 0x3c0000000000000000000000000000000000000000000000000000 1 = false := by decide +kernel
+set_option maxRecDepth 100000 in
+set_option maxHeartbeats 0 in
 lemma floor1All : ∀ p ∈ floor1Cases, BinarySearch.chk [] G1 0 14 1 p.1 p.2 = false := by
   intro p hp
   simp only [floor1Cases, List.mem_cons, List.not_mem_nil, or_false] at hp
@@ -6875,110 +7713,216 @@ lemma floor1All : ∀ p ∈ floor1Cases, BinarySearch.chk [] G1 0 14 1 p.1 p.2 =
   · exact floor1Check33
   · exact floor1Check34
   · exact floor1Check35
+set_option maxRecDepth 100000 in
+set_option maxHeartbeats 0 in
 def floor2Cases : List (ℕ × ℕ) := [(0x3fffffffffffffffffffffffffffffffffffffffffffffffffffff,1)]
+set_option maxRecDepth 100000 in
+set_option maxHeartbeats 0 in
 lemma floor2Cover : mFull floor2Cases = true := by decide +kernel
+set_option maxRecDepth 100000 in
+set_option maxHeartbeats 0 in
 lemma floor2Check0 : chk [] P1 0 14 2 0x3fffffffffffffffffffffffffffffffffffffffffffffffffffff 1 = false := by decide +kernel
+set_option maxRecDepth 100000 in
+set_option maxHeartbeats 0 in
 lemma floor2All : ∀ p ∈ floor2Cases, chk [] P1 0 14 2 p.1 p.2 = false := by
   intro p hp
   simp only [floor2Cases, List.mem_cons, List.not_mem_nil, or_false] at hp
   rcases hp with rfl
   · exact floor2Check0
+set_option maxRecDepth 100000 in
+set_option maxHeartbeats 0 in
 def floor3Cases : List (ℕ × ℕ) := [(0x3fffffffffffffffffffffffffffffffffffffffffffffffffffff,1)]
+set_option maxRecDepth 100000 in
+set_option maxHeartbeats 0 in
 lemma floor3Cover : mFull floor3Cases = true := by decide +kernel
+set_option maxRecDepth 100000 in
+set_option maxHeartbeats 0 in
 lemma floor3Check0 : chk [] P1 0 14 3 0x3fffffffffffffffffffffffffffffffffffffffffffffffffffff 1 = false := by decide +kernel
+set_option maxRecDepth 100000 in
+set_option maxHeartbeats 0 in
 lemma floor3All : ∀ p ∈ floor3Cases, chk [] P1 0 14 3 p.1 p.2 = false := by
   intro p hp
   simp only [floor3Cases, List.mem_cons, List.not_mem_nil, or_false] at hp
   rcases hp with rfl
   · exact floor3Check0
+set_option maxRecDepth 100000 in
+set_option maxHeartbeats 0 in
 def floor4Cases : List (ℕ × ℕ) := [(0x3fffffffffffffffffffffffffffffffffffffffffffffffffffff,1)]
+set_option maxRecDepth 100000 in
+set_option maxHeartbeats 0 in
 lemma floor4Cover : mFull floor4Cases = true := by decide +kernel
+set_option maxRecDepth 100000 in
+set_option maxHeartbeats 0 in
 lemma floor4Check0 : chk [] P1 0 14 4 0x3fffffffffffffffffffffffffffffffffffffffffffffffffffff 1 = false := by decide +kernel
+set_option maxRecDepth 100000 in
+set_option maxHeartbeats 0 in
 lemma floor4All : ∀ p ∈ floor4Cases, chk [] P1 0 14 4 p.1 p.2 = false := by
   intro p hp
   simp only [floor4Cases, List.mem_cons, List.not_mem_nil, or_false] at hp
   rcases hp with rfl
   · exact floor4Check0
+set_option maxRecDepth 100000 in
+set_option maxHeartbeats 0 in
 def floor5Cases : List (ℕ × ℕ) := [(0x3fffffffffffffffffffffffffffffffffffffffffffffffffffff,1)]
+set_option maxRecDepth 100000 in
+set_option maxHeartbeats 0 in
 lemma floor5Cover : mFull floor5Cases = true := by decide +kernel
+set_option maxRecDepth 100000 in
+set_option maxHeartbeats 0 in
 lemma floor5Check0 : chk [] P1 0 14 5 0x3fffffffffffffffffffffffffffffffffffffffffffffffffffff 1 = false := by decide +kernel
+set_option maxRecDepth 100000 in
+set_option maxHeartbeats 0 in
 lemma floor5All : ∀ p ∈ floor5Cases, chk [] P1 0 14 5 p.1 p.2 = false := by
   intro p hp
   simp only [floor5Cases, List.mem_cons, List.not_mem_nil, or_false] at hp
   rcases hp with rfl
   · exact floor5Check0
+set_option maxRecDepth 100000 in
+set_option maxHeartbeats 0 in
 def floor6Cases : List (ℕ × ℕ) := [(0x3fffffffffffffffffffffffffffffffffffffffffffffffffffff,1)]
+set_option maxRecDepth 100000 in
+set_option maxHeartbeats 0 in
 lemma floor6Cover : mFull floor6Cases = true := by decide +kernel
+set_option maxRecDepth 100000 in
+set_option maxHeartbeats 0 in
 lemma floor6Check0 : chk [] P1 0 14 6 0x3fffffffffffffffffffffffffffffffffffffffffffffffffffff 1 = false := by decide +kernel
+set_option maxRecDepth 100000 in
+set_option maxHeartbeats 0 in
 lemma floor6All : ∀ p ∈ floor6Cases, chk [] P1 0 14 6 p.1 p.2 = false := by
   intro p hp
   simp only [floor6Cases, List.mem_cons, List.not_mem_nil, or_false] at hp
   rcases hp with rfl
   · exact floor6Check0
+set_option maxRecDepth 100000 in
+set_option maxHeartbeats 0 in
 def floor7Cases : List (ℕ × ℕ) := [(0x3fffffffffffffffffffffffffffffffffffffffffffffffffffff,1)]
+set_option maxRecDepth 100000 in
+set_option maxHeartbeats 0 in
 lemma floor7Cover : mFull floor7Cases = true := by decide +kernel
+set_option maxRecDepth 100000 in
+set_option maxHeartbeats 0 in
 lemma floor7Check0 : chk [] P1 0 14 7 0x3fffffffffffffffffffffffffffffffffffffffffffffffffffff 1 = false := by decide +kernel
+set_option maxRecDepth 100000 in
+set_option maxHeartbeats 0 in
 lemma floor7All : ∀ p ∈ floor7Cases, chk [] P1 0 14 7 p.1 p.2 = false := by
   intro p hp
   simp only [floor7Cases, List.mem_cons, List.not_mem_nil, or_false] at hp
   rcases hp with rfl
   · exact floor7Check0
+set_option maxRecDepth 100000 in
+set_option maxHeartbeats 0 in
 def floor8Cases : List (ℕ × ℕ) := [(0x3fffffffffffffffffffffffffffffffffffffffffffffffffffff,1)]
+set_option maxRecDepth 100000 in
+set_option maxHeartbeats 0 in
 lemma floor8Cover : mFull floor8Cases = true := by decide +kernel
+set_option maxRecDepth 100000 in
+set_option maxHeartbeats 0 in
 lemma floor8Check0 : chk [] P1 0 14 8 0x3fffffffffffffffffffffffffffffffffffffffffffffffffffff 1 = false := by decide +kernel
+set_option maxRecDepth 100000 in
+set_option maxHeartbeats 0 in
 lemma floor8All : ∀ p ∈ floor8Cases, chk [] P1 0 14 8 p.1 p.2 = false := by
   intro p hp
   simp only [floor8Cases, List.mem_cons, List.not_mem_nil, or_false] at hp
   rcases hp with rfl
   · exact floor8Check0
+set_option maxRecDepth 100000 in
+set_option maxHeartbeats 0 in
 def floor9Cases : List (ℕ × ℕ) := [(0x3fffffffffffffffffffffffffffffffffffffffffffffffffffff,1)]
+set_option maxRecDepth 100000 in
+set_option maxHeartbeats 0 in
 lemma floor9Cover : mFull floor9Cases = true := by decide +kernel
+set_option maxRecDepth 100000 in
+set_option maxHeartbeats 0 in
 lemma floor9Check0 : chk [] P1 0 14 9 0x3fffffffffffffffffffffffffffffffffffffffffffffffffffff 1 = false := by decide +kernel
+set_option maxRecDepth 100000 in
+set_option maxHeartbeats 0 in
 lemma floor9All : ∀ p ∈ floor9Cases, chk [] P1 0 14 9 p.1 p.2 = false := by
   intro p hp
   simp only [floor9Cases, List.mem_cons, List.not_mem_nil, or_false] at hp
   rcases hp with rfl
   · exact floor9Check0
+set_option maxRecDepth 100000 in
+set_option maxHeartbeats 0 in
 def floor10Cases : List (ℕ × ℕ) := [(0x3fffffffffffffffffffffffffffffffffffffffffffffffffffff,1)]
+set_option maxRecDepth 100000 in
+set_option maxHeartbeats 0 in
 lemma floor10Cover : mFull floor10Cases = true := by decide +kernel
+set_option maxRecDepth 100000 in
+set_option maxHeartbeats 0 in
 lemma floor10Check0 : chk [] P1 0 14 10 0x3fffffffffffffffffffffffffffffffffffffffffffffffffffff 1 = false := by decide +kernel
+set_option maxRecDepth 100000 in
+set_option maxHeartbeats 0 in
 lemma floor10All : ∀ p ∈ floor10Cases, chk [] P1 0 14 10 p.1 p.2 = false := by
   intro p hp
   simp only [floor10Cases, List.mem_cons, List.not_mem_nil, or_false] at hp
   rcases hp with rfl
   · exact floor10Check0
+set_option maxRecDepth 100000 in
+set_option maxHeartbeats 0 in
 def floor11Cases : List (ℕ × ℕ) := [(0x3fffffffffffffffffffffffffffffffffffffffffffffffffffff,1)]
+set_option maxRecDepth 100000 in
+set_option maxHeartbeats 0 in
 lemma floor11Cover : mFull floor11Cases = true := by decide +kernel
+set_option maxRecDepth 100000 in
+set_option maxHeartbeats 0 in
 lemma floor11Check0 : chk [] P1 0 14 11 0x3fffffffffffffffffffffffffffffffffffffffffffffffffffff 1 = false := by decide +kernel
+set_option maxRecDepth 100000 in
+set_option maxHeartbeats 0 in
 lemma floor11All : ∀ p ∈ floor11Cases, chk [] P1 0 14 11 p.1 p.2 = false := by
   intro p hp
   simp only [floor11Cases, List.mem_cons, List.not_mem_nil, or_false] at hp
   rcases hp with rfl
   · exact floor11Check0
+set_option maxRecDepth 100000 in
+set_option maxHeartbeats 0 in
 def floor12Cases : List (ℕ × ℕ) := [(0x3fffffffffffffffffffffffffffffffffffffffffffffffffffff,1)]
+set_option maxRecDepth 100000 in
+set_option maxHeartbeats 0 in
 lemma floor12Cover : mFull floor12Cases = true := by decide +kernel
+set_option maxRecDepth 100000 in
+set_option maxHeartbeats 0 in
 lemma floor12Check0 : chk [] P1 0 14 12 0x3fffffffffffffffffffffffffffffffffffffffffffffffffffff 1 = false := by decide +kernel
+set_option maxRecDepth 100000 in
+set_option maxHeartbeats 0 in
 lemma floor12All : ∀ p ∈ floor12Cases, chk [] P1 0 14 12 p.1 p.2 = false := by
   intro p hp
   simp only [floor12Cases, List.mem_cons, List.not_mem_nil, or_false] at hp
   rcases hp with rfl
   · exact floor12Check0
+set_option maxRecDepth 100000 in
+set_option maxHeartbeats 0 in
 def floor13Cases : List (ℕ × ℕ) := [(0x3fffffffffffffffffffffffffffffffffffffffffffffffffffff,1)]
+set_option maxRecDepth 100000 in
+set_option maxHeartbeats 0 in
 lemma floor13Cover : mFull floor13Cases = true := by decide +kernel
+set_option maxRecDepth 100000 in
+set_option maxHeartbeats 0 in
 lemma floor13Check0 : chk [] P1 0 14 13 0x3fffffffffffffffffffffffffffffffffffffffffffffffffffff 1 = false := by decide +kernel
+set_option maxRecDepth 100000 in
+set_option maxHeartbeats 0 in
 lemma floor13All : ∀ p ∈ floor13Cases, chk [] P1 0 14 13 p.1 p.2 = false := by
   intro p hp
   simp only [floor13Cases, List.mem_cons, List.not_mem_nil, or_false] at hp
   rcases hp with rfl
   · exact floor13Check0
+set_option maxRecDepth 100000 in
+set_option maxHeartbeats 0 in
 def floor14Cases : List (ℕ × ℕ) := [(0x3fffffffffffffffffffffffffffffffffffffffffffffffffffff,1)]
+set_option maxRecDepth 100000 in
+set_option maxHeartbeats 0 in
 lemma floor14Cover : mFull floor14Cases = true := by decide +kernel
+set_option maxRecDepth 100000 in
+set_option maxHeartbeats 0 in
 lemma floor14Check0 : chk [] P1 0 14 14 0x3fffffffffffffffffffffffffffffffffffffffffffffffffffff 1 = false := by decide +kernel
+set_option maxRecDepth 100000 in
+set_option maxHeartbeats 0 in
 lemma floor14All : ∀ p ∈ floor14Cases, chk [] P1 0 14 14 p.1 p.2 = false := by
   intro p hp
   simp only [floor14Cases, List.mem_cons, List.not_mem_nil, or_false] at hp
   rcases hp with rfl
   · exact floor14Check0
+set_option maxRecDepth 100000 in
+set_option maxHeartbeats 0 in
 lemma baseFloor : Imp [] 0 15 := by
   apply imp_of_g1 (Q := P1) (Q1 := G1) (by decide +kernel) (by decide +kernel)
     (by decide) P1ok G1ok
@@ -7018,46 +7962,122 @@ lemma baseFloor : Imp [] 0 15 := by
 end PEqualNP.Outside.L_meta_59755
 
 namespace PEqualNP.Outside.L_meta_59755
-set_option maxRecDepth 100000
-set_option maxHeartbeats 0
+set_option maxRecDepth 100000 in
+set_option maxHeartbeats 0 in
 def signedCases : List (ℕ × ℕ) := [(0x3f,0), (0xfc0,0), (0x3f000,0), (0xfc0000,0), (0x3f000000,0), (0xfc0000000,0), (0x3f000000000,0), (0xfc0000000000,0), (0x3f000000000000,0), (0xfc0000000000000,0), (0x3f000000000000000,0), (0xfc0000000000000000,0), (0x3f000000000000000000,0), (0xfc0000000000000000000,0), (0x3f000000000000000000000,0), (0xfc0000000000000000000000,0), (0x3f000000000000000000000000,0), (0xfc0000000000000000000000000,0), (0x3f000000000000000000000000000,0), (0xfc0000000000000000000000000000,0), (0x3f000000000000000000000000000000,0), (0xfc0000000000000000000000000000000,0), (0x3f000000000000000000000000000000000,0), (0xfc0000000000000000000000000000000000,0), (0x3f000000000000000000000000000000000000,0), (0xfc0000000000000000000000000000000000000,0), (0x3f000000000000000000000000000000000000000,0), (0xfc0000000000000000000000000000000000000000,0), (0x3f000000000000000000000000000000000000000000,0), (0xfc0000000000000000000000000000000000000000000,0), (0x3f000000000000000000000000000000000000000000000,0), (0xfc0000000000000000000000000000000000000000000000,0), (0x3f000000000000000000000000000000000000000000000000,0), (0xfc0000000000000000000000000000000000000000000000000,0), (0x3f000000000000000000000000000000000000000000000000000,0), (0x3c0000000000000000000000000000000000000000000000000000,1)]
+set_option maxRecDepth 100000 in
+set_option maxHeartbeats 0 in
 lemma signedCover : mFull signedCases = true := by decide +kernel
+set_option maxRecDepth 100000 in
+set_option maxHeartbeats 0 in
 lemma signedCheck0 : BinarySearch.chk [] G1 0 15 1 0x3f 0 = false := by decide +kernel
+set_option maxRecDepth 100000 in
+set_option maxHeartbeats 0 in
 lemma signedCheck1 : BinarySearch.chk [] G1 0 15 1 0xfc0 0 = false := by decide +kernel
+set_option maxRecDepth 100000 in
+set_option maxHeartbeats 0 in
 lemma signedCheck2 : BinarySearch.chk [] G1 0 15 1 0x3f000 0 = false := by decide +kernel
+set_option maxRecDepth 100000 in
+set_option maxHeartbeats 0 in
 lemma signedCheck3 : BinarySearch.chk [] G1 0 15 1 0xfc0000 0 = false := by decide +kernel
+set_option maxRecDepth 100000 in
+set_option maxHeartbeats 0 in
 lemma signedCheck4 : BinarySearch.chk [] G1 0 15 1 0x3f000000 0 = false := by decide +kernel
+set_option maxRecDepth 100000 in
+set_option maxHeartbeats 0 in
 lemma signedCheck5 : BinarySearch.chk [] G1 0 15 1 0xfc0000000 0 = false := by decide +kernel
+set_option maxRecDepth 100000 in
+set_option maxHeartbeats 0 in
 lemma signedCheck6 : BinarySearch.chk [] G1 0 15 1 0x3f000000000 0 = false := by decide +kernel
+set_option maxRecDepth 100000 in
+set_option maxHeartbeats 0 in
 lemma signedCheck7 : BinarySearch.chk [] G1 0 15 1 0xfc0000000000 0 = false := by decide +kernel
+set_option maxRecDepth 100000 in
+set_option maxHeartbeats 0 in
 lemma signedCheck8 : BinarySearch.chk [] G1 0 15 1 0x3f000000000000 0 = false := by decide +kernel
+set_option maxRecDepth 100000 in
+set_option maxHeartbeats 0 in
 lemma signedCheck9 : BinarySearch.chk [] G1 0 15 1 0xfc0000000000000 0 = false := by decide +kernel
+set_option maxRecDepth 100000 in
+set_option maxHeartbeats 0 in
 lemma signedCheck10 : BinarySearch.chk [] G1 0 15 1 0x3f000000000000000 0 = false := by decide +kernel
+set_option maxRecDepth 100000 in
+set_option maxHeartbeats 0 in
 lemma signedCheck11 : BinarySearch.chk [] G1 0 15 1 0xfc0000000000000000 0 = false := by decide +kernel
+set_option maxRecDepth 100000 in
+set_option maxHeartbeats 0 in
 lemma signedCheck12 : BinarySearch.chk [] G1 0 15 1 0x3f000000000000000000 0 = false := by decide +kernel
+set_option maxRecDepth 100000 in
+set_option maxHeartbeats 0 in
 lemma signedCheck13 : BinarySearch.chk [] G1 0 15 1 0xfc0000000000000000000 0 = false := by decide +kernel
+set_option maxRecDepth 100000 in
+set_option maxHeartbeats 0 in
 lemma signedCheck14 : BinarySearch.chk [] G1 0 15 1 0x3f000000000000000000000 0 = false := by decide +kernel
+set_option maxRecDepth 100000 in
+set_option maxHeartbeats 0 in
 lemma signedCheck15 : BinarySearch.chk [] G1 0 15 1 0xfc0000000000000000000000 0 = false := by decide +kernel
+set_option maxRecDepth 100000 in
+set_option maxHeartbeats 0 in
 lemma signedCheck16 : BinarySearch.chk [] G1 0 15 1 0x3f000000000000000000000000 0 = false := by decide +kernel
+set_option maxRecDepth 100000 in
+set_option maxHeartbeats 0 in
 lemma signedCheck17 : BinarySearch.chk [] G1 0 15 1 0xfc0000000000000000000000000 0 = false := by decide +kernel
+set_option maxRecDepth 100000 in
+set_option maxHeartbeats 0 in
 lemma signedCheck18 : BinarySearch.chk [] G1 0 15 1 0x3f000000000000000000000000000 0 = false := by decide +kernel
+set_option maxRecDepth 100000 in
+set_option maxHeartbeats 0 in
 lemma signedCheck19 : BinarySearch.chk [] G1 0 15 1 0xfc0000000000000000000000000000 0 = false := by decide +kernel
+set_option maxRecDepth 100000 in
+set_option maxHeartbeats 0 in
 lemma signedCheck20 : BinarySearch.chk [] G1 0 15 1 0x3f000000000000000000000000000000 0 = false := by decide +kernel
+set_option maxRecDepth 100000 in
+set_option maxHeartbeats 0 in
 lemma signedCheck21 : BinarySearch.chk [] G1 0 15 1 0xfc0000000000000000000000000000000 0 = false := by decide +kernel
+set_option maxRecDepth 100000 in
+set_option maxHeartbeats 0 in
 lemma signedCheck22 : BinarySearch.chk [] G1 0 15 1 0x3f000000000000000000000000000000000 0 = false := by decide +kernel
+set_option maxRecDepth 100000 in
+set_option maxHeartbeats 0 in
 lemma signedCheck23 : BinarySearch.chk [] G1 0 15 1 0xfc0000000000000000000000000000000000 0 = false := by decide +kernel
+set_option maxRecDepth 100000 in
+set_option maxHeartbeats 0 in
 lemma signedCheck24 : BinarySearch.chk [] G1 0 15 1 0x3f000000000000000000000000000000000000 0 = false := by decide +kernel
+set_option maxRecDepth 100000 in
+set_option maxHeartbeats 0 in
 lemma signedCheck25 : BinarySearch.chk [] G1 0 15 1 0xfc0000000000000000000000000000000000000 0 = false := by decide +kernel
+set_option maxRecDepth 100000 in
+set_option maxHeartbeats 0 in
 lemma signedCheck26 : BinarySearch.chk [] G1 0 15 1 0x3f000000000000000000000000000000000000000 0 = false := by decide +kernel
+set_option maxRecDepth 100000 in
+set_option maxHeartbeats 0 in
 lemma signedCheck27 : BinarySearch.chk [] G1 0 15 1 0xfc0000000000000000000000000000000000000000 0 = false := by decide +kernel
+set_option maxRecDepth 100000 in
+set_option maxHeartbeats 0 in
 lemma signedCheck28 : BinarySearch.chk [] G1 0 15 1 0x3f000000000000000000000000000000000000000000 0 = false := by decide +kernel
+set_option maxRecDepth 100000 in
+set_option maxHeartbeats 0 in
 lemma signedCheck29 : BinarySearch.chk [] G1 0 15 1 0xfc0000000000000000000000000000000000000000000 0 = false := by decide +kernel
+set_option maxRecDepth 100000 in
+set_option maxHeartbeats 0 in
 lemma signedCheck30 : BinarySearch.chk [] G1 0 15 1 0x3f000000000000000000000000000000000000000000000 0 = false := by decide +kernel
+set_option maxRecDepth 100000 in
+set_option maxHeartbeats 0 in
 lemma signedCheck31 : BinarySearch.chk [] G1 0 15 1 0xfc0000000000000000000000000000000000000000000000 0 = false := by decide +kernel
+set_option maxRecDepth 100000 in
+set_option maxHeartbeats 0 in
 lemma signedCheck32 : BinarySearch.chk [] G1 0 15 1 0x3f000000000000000000000000000000000000000000000000 0 = false := by decide +kernel
+set_option maxRecDepth 100000 in
+set_option maxHeartbeats 0 in
 lemma signedCheck33 : BinarySearch.chk [] G1 0 15 1 0xfc0000000000000000000000000000000000000000000000000 0 = false := by decide +kernel
+set_option maxRecDepth 100000 in
+set_option maxHeartbeats 0 in
 lemma signedCheck34 : BinarySearch.chk [] G1 0 15 1 0x3f000000000000000000000000000000000000000000000000000 0 = false := by decide +kernel
+set_option maxRecDepth 100000 in
+set_option maxHeartbeats 0 in
 lemma signedCheck35 : BinarySearch.chk [] G1 0 15 1 0x3c0000000000000000000000000000000000000000000000000000 1 = false := by decide +kernel
+set_option maxRecDepth 100000 in
+set_option maxHeartbeats 0 in
 lemma signedAll : ∀ p ∈ signedCases, BinarySearch.chk [] G1 0 15 1 p.1 p.2 = false := by
   intro p hp
   simp only [signedCases, List.mem_cons, List.not_mem_nil, or_false] at hp
@@ -7098,6 +8118,8 @@ lemma signedAll : ∀ p ∈ signedCases, BinarySearch.chk [] G1 0 15 1 p.1 p.2 =
   · exact signedCheck33
   · exact signedCheck34
   · exact signedCheck35
+set_option maxRecDepth 100000 in
+set_option maxHeartbeats 0 in
 lemma signedImpossible (floor : Imp [] 0 15) (S : Finset ℕ)
     (sw : (S : Set ℕ) ⊆ WZ [] 0) (hl : Live Z0 (mz 0) (tz 0) 15 1 S) : False := by
   exact BinarySearch.rejectMinimum (Q := G1) (L := 16) (by decide +kernel)
@@ -7107,5 +8129,3 @@ end PEqualNP.Outside.L_meta_59755
 open PEqualNP.Outside.L_meta_59755 in
 theorem PEqualNP.Outside.L_meta_59755 : ∀ (gates : List PEqualNP.CircuitLowerBounds.Gate) (o : ℕ), (∀ g ∈ gates, (g.op = PEqualNP.CircuitLowerBounds.GateOp.and ∨ g.op = PEqualNP.CircuitLowerBounds.GateOp.or ∨ g.op = PEqualNP.CircuitLowerBounds.GateOp.not) ∧ g.inputs.length ≤ 2) → (∀ i j : Fin gates.length, (gates.get i).op = PEqualNP.CircuitLowerBounds.GateOp.not → (gates.get j).op = PEqualNP.CircuitLowerBounds.GateOp.not → i = j) → (∀ x : Fin 8 → Bool, PEqualNP.CircuitLowerBounds.Circuit.eval ⟨gates, o⟩ (List.ofFn x) = decide (∃ i < ([0, 2, 0, 3, 1, 3, 1, 4, 2, 4, 0, 5, 1, 5, 2, 5, 3, 5, 0, 6, 1, 6, 2, 6, 3, 6, 5, 6, 0, 7, 1, 7, 2, 7, 3, 7, 5, 7, 6, 7] : List ℕ).length / 2, (List.ofFn x).getD (([0, 2, 0, 3, 1, 3, 1, 4, 2, 4, 0, 5, 1, 5, 2, 5, 3, 5, 0, 6, 1, 6, 2, 6, 3, 6, 5, 6, 0, 7, 1, 7, 2, 7, 3, 7, 5, 7, 6, 7] : List ℕ).getD (2 * i) 0) false = true ∧ (List.ofFn x).getD (([0, 2, 0, 3, 1, 3, 1, 4, 2, 4, 0, 5, 1, 5, 2, 5, 3, 5, 0, 6, 1, 6, 2, 6, 3, 6, 5, 6, 0, 7, 1, 7, 2, 7, 3, 7, 5, 7, 6, 7] : List ℕ).getD (2 * i + 1) 0) false = true)) → ∃ (gates' : List PEqualNP.CircuitLowerBounds.Gate) (o' : ℕ), (∀ g ∈ gates', (g.op = PEqualNP.CircuitLowerBounds.GateOp.and ∨ g.op = PEqualNP.CircuitLowerBounds.GateOp.or) ∧ g.inputs.length ≤ 2) ∧ gates'.length ≤ gates.length ∧ ∀ x : Fin 8 → Bool, PEqualNP.CircuitLowerBounds.Circuit.eval ⟨gates', o'⟩ (List.ofFn x) = decide (∃ i < ([0, 2, 0, 3, 1, 3, 1, 4, 2, 4, 0, 5, 1, 5, 2, 5, 3, 5, 0, 6, 1, 6, 2, 6, 3, 6, 5, 6, 0, 7, 1, 7, 2, 7, 3, 7, 5, 7, 6, 7] : List ℕ).length / 2, (List.ofFn x).getD (([0, 2, 0, 3, 1, 3, 1, 4, 2, 4, 0, 5, 1, 5, 2, 5, 3, 5, 0, 6, 1, 6, 2, 6, 3, 6, 5, 6, 0, 7, 1, 7, 2, 7, 3, 7, 5, 7, 6, 7] : List ℕ).getD (2 * i) 0) false = true ∧ (List.ofFn x).getD (([0, 2, 0, 3, 1, 3, 1, 4, 2, 4, 0, 5, 1, 5, 2, 5, 3, 5, 0, 6, 1, 6, 2, 6, 3, 6, 5, 6, 0, 7, 1, 7, 2, 7, 3, 7, 5, 7, 6, 7] : List ℕ).getD (2 * i + 1) 0) false = true) :=
   finish baseFloor (signedImpossible baseFloor)
-
-#print axioms PEqualNP.Outside.L_meta_59755
